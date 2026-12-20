@@ -1,0 +1,5002 @@
+[
+  {
+    "loanId": "LN00001",
+    "bookId": "BK068",
+    "memberId": "MB0076",
+    "issuedAt": "2025-08-30",
+    "dueAt": "2025-09-13",
+    "returnedAt": "2025-09-06",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00002",
+    "bookId": "BK025",
+    "memberId": "MB0099",
+    "issuedAt": "2025-03-30",
+    "dueAt": "2025-04-13",
+    "returnedAt": "2025-04-23",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00003",
+    "bookId": "BK071",
+    "memberId": "MB0110",
+    "issuedAt": "2025-01-29",
+    "dueAt": "2025-02-12",
+    "returnedAt": "2025-02-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00004",
+    "bookId": "BK035",
+    "memberId": "MB0016",
+    "issuedAt": "2025-04-20",
+    "dueAt": "2025-05-04",
+    "returnedAt": "2025-05-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00005",
+    "bookId": "BK033",
+    "memberId": "MB0102",
+    "issuedAt": "2025-01-05",
+    "dueAt": "2025-01-19",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00006",
+    "bookId": "BK038",
+    "memberId": "MB0061",
+    "issuedAt": "2025-02-18",
+    "dueAt": "2025-03-04",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00007",
+    "bookId": "BK001",
+    "memberId": "MB0134",
+    "issuedAt": "2025-11-18",
+    "dueAt": "2025-12-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00008",
+    "bookId": "BK044",
+    "memberId": "MB0080",
+    "issuedAt": "2025-05-04",
+    "dueAt": "2025-05-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00009",
+    "bookId": "BK070",
+    "memberId": "MB0064",
+    "issuedAt": "2025-09-09",
+    "dueAt": "2025-09-23",
+    "returnedAt": "2025-09-30",
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00010",
+    "bookId": "BK025",
+    "memberId": "MB0059",
+    "issuedAt": "2025-05-21",
+    "dueAt": "2025-06-04",
+    "returnedAt": "2025-06-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00011",
+    "bookId": "BK052",
+    "memberId": "MB0051",
+    "issuedAt": "2025-11-24",
+    "dueAt": "2025-12-08",
+    "returnedAt": "2025-12-12",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00012",
+    "bookId": "BK015",
+    "memberId": "MB0033",
+    "issuedAt": "2025-11-02",
+    "dueAt": "2025-11-16",
+    "returnedAt": "2025-11-17",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00013",
+    "bookId": "BK046",
+    "memberId": "MB0142",
+    "issuedAt": "2025-10-14",
+    "dueAt": "2025-10-28",
+    "returnedAt": "2025-11-07",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00014",
+    "bookId": "BK060",
+    "memberId": "MB0112",
+    "issuedAt": "2025-07-25",
+    "dueAt": "2025-08-08",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00015",
+    "bookId": "BK020",
+    "memberId": "MB0028",
+    "issuedAt": "2025-01-01",
+    "dueAt": "2025-11-20",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00016",
+    "bookId": "BK067",
+    "memberId": "MB0014",
+    "issuedAt": "2025-10-10",
+    "dueAt": "2025-10-24",
+    "returnedAt": "2025-10-30",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00017",
+    "bookId": "BK044",
+    "memberId": "MB0001",
+    "issuedAt": "2025-11-09",
+    "dueAt": "2025-11-23",
+    "returnedAt": "2025-11-19",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00018",
+    "bookId": "BK056",
+    "memberId": "MB0071",
+    "issuedAt": "2025-02-25",
+    "dueAt": "2025-03-11",
+    "returnedAt": "2025-03-22",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00019",
+    "bookId": "BK011",
+    "memberId": "MB0061",
+    "issuedAt": "2025-08-10",
+    "dueAt": "2025-08-24",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00020",
+    "bookId": "BK004",
+    "memberId": "MB0029",
+    "issuedAt": "2025-06-02",
+    "dueAt": "2025-06-16",
+    "returnedAt": "2025-06-04",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00021",
+    "bookId": "BK013",
+    "memberId": "MB0001",
+    "issuedAt": "2025-07-12",
+    "dueAt": "2025-07-26",
+    "returnedAt": "2025-07-29",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00022",
+    "bookId": "BK053",
+    "memberId": "MB0059",
+    "issuedAt": "2025-09-07",
+    "dueAt": "2025-09-21",
+    "returnedAt": "2025-09-08",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00023",
+    "bookId": "BK062",
+    "memberId": "MB0087",
+    "issuedAt": "2025-03-11",
+    "dueAt": "2025-03-25",
+    "returnedAt": "2025-03-21",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00024",
+    "bookId": "BK079",
+    "memberId": "MB0049",
+    "issuedAt": "2025-11-08",
+    "dueAt": "2025-11-22",
+    "returnedAt": "2025-11-13",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00025",
+    "bookId": "BK064",
+    "memberId": "MB0054",
+    "issuedAt": "2025-01-27",
+    "dueAt": "2025-02-10",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00026",
+    "bookId": "BK070",
+    "memberId": "MB0101",
+    "issuedAt": "2025-10-10",
+    "dueAt": "2025-10-24",
+    "returnedAt": "2025-10-18",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00027",
+    "bookId": "BK035",
+    "memberId": "MB0137",
+    "issuedAt": "2025-01-14",
+    "dueAt": "2025-01-28",
+    "returnedAt": "2025-01-21",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00028",
+    "bookId": "BK035",
+    "memberId": "MB0088",
+    "issuedAt": "2025-09-28",
+    "dueAt": "2025-10-12",
+    "returnedAt": "2025-10-17",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00029",
+    "bookId": "BK025",
+    "memberId": "MB0147",
+    "issuedAt": "2025-10-30",
+    "dueAt": "2025-11-13",
+    "returnedAt": "2025-11-03",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00030",
+    "bookId": "BK067",
+    "memberId": "MB0100",
+    "issuedAt": "2025-04-01",
+    "dueAt": "2025-04-15",
+    "returnedAt": "2025-04-22",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00031",
+    "bookId": "BK009",
+    "memberId": "MB0102",
+    "issuedAt": "2025-05-25",
+    "dueAt": "2025-06-08",
+    "returnedAt": "2025-05-31",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00032",
+    "bookId": "BK004",
+    "memberId": "MB0142",
+    "issuedAt": "2025-01-04",
+    "dueAt": "2025-01-18",
+    "returnedAt": "2025-01-07",
+    "status": "Returned",
+    "fineAmount": 15.0
+  },
+  {
+    "loanId": "LN00033",
+    "bookId": "BK021",
+    "memberId": "MB0017",
+    "issuedAt": "2025-08-28",
+    "dueAt": "2025-09-11",
+    "returnedAt": "2025-09-05",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00034",
+    "bookId": "BK062",
+    "memberId": "MB0083",
+    "issuedAt": "2025-03-22",
+    "dueAt": "2025-04-05",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00035",
+    "bookId": "BK077",
+    "memberId": "MB0050",
+    "issuedAt": "2025-01-23",
+    "dueAt": "2025-02-06",
+    "returnedAt": "2025-02-15",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00036",
+    "bookId": "BK028",
+    "memberId": "MB0013",
+    "issuedAt": "2025-05-04",
+    "dueAt": "2025-05-18",
+    "returnedAt": "2025-05-17",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00037",
+    "bookId": "BK009",
+    "memberId": "MB0066",
+    "issuedAt": "2025-09-26",
+    "dueAt": "2025-10-10",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00038",
+    "bookId": "BK034",
+    "memberId": "MB0084",
+    "issuedAt": "2025-10-29",
+    "dueAt": "2025-11-12",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00039",
+    "bookId": "BK066",
+    "memberId": "MB0077",
+    "issuedAt": "2025-04-03",
+    "dueAt": "2025-04-17",
+    "returnedAt": "2025-04-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00040",
+    "bookId": "BK004",
+    "memberId": "MB0096",
+    "issuedAt": "2025-11-29",
+    "dueAt": "2025-12-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00041",
+    "bookId": "BK030",
+    "memberId": "MB0114",
+    "issuedAt": "2025-10-07",
+    "dueAt": "2025-10-21",
+    "returnedAt": "2025-10-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00042",
+    "bookId": "BK044",
+    "memberId": "MB0097",
+    "issuedAt": "2025-09-29",
+    "dueAt": "2025-10-13",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00043",
+    "bookId": "BK060",
+    "memberId": "MB0093",
+    "issuedAt": "2025-08-10",
+    "dueAt": "2025-08-24",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00044",
+    "bookId": "BK014",
+    "memberId": "MB0127",
+    "issuedAt": "2025-11-15",
+    "dueAt": "2025-11-29",
+    "returnedAt": "2025-11-16",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00045",
+    "bookId": "BK016",
+    "memberId": "MB0015",
+    "issuedAt": "2025-12-09",
+    "dueAt": "2025-12-23",
+    "returnedAt": "2025-12-21",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00046",
+    "bookId": "BK043",
+    "memberId": "MB0054",
+    "issuedAt": "2025-02-05",
+    "dueAt": "2025-02-19",
+    "returnedAt": "2025-03-01",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00047",
+    "bookId": "BK028",
+    "memberId": "MB0144",
+    "issuedAt": "2025-04-06",
+    "dueAt": "2025-04-20",
+    "returnedAt": "2025-04-17",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00048",
+    "bookId": "BK072",
+    "memberId": "MB0092",
+    "issuedAt": "2025-01-04",
+    "dueAt": "2025-01-18",
+    "returnedAt": "2025-01-08",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00049",
+    "bookId": "BK060",
+    "memberId": "MB0065",
+    "issuedAt": "2025-09-25",
+    "dueAt": "2025-10-09",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00050",
+    "bookId": "BK006",
+    "memberId": "MB0112",
+    "issuedAt": "2025-10-09",
+    "dueAt": "2025-10-23",
+    "returnedAt": "2025-10-28",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00051",
+    "bookId": "BK026",
+    "memberId": "MB0001",
+    "issuedAt": "2025-03-20",
+    "dueAt": "2025-04-03",
+    "returnedAt": "2025-03-24",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00052",
+    "bookId": "BK042",
+    "memberId": "MB0003",
+    "issuedAt": "2025-06-09",
+    "dueAt": "2025-06-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00053",
+    "bookId": "BK031",
+    "memberId": "MB0145",
+    "issuedAt": "2025-06-04",
+    "dueAt": "2025-06-18",
+    "returnedAt": "2025-06-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00054",
+    "bookId": "BK072",
+    "memberId": "MB0089",
+    "issuedAt": "2025-10-04",
+    "dueAt": "2025-10-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00055",
+    "bookId": "BK024",
+    "memberId": "MB0123",
+    "issuedAt": "2025-06-12",
+    "dueAt": "2025-06-26",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00056",
+    "bookId": "BK056",
+    "memberId": "MB0105",
+    "issuedAt": "2025-07-12",
+    "dueAt": "2025-07-26",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00057",
+    "bookId": "BK024",
+    "memberId": "MB0137",
+    "issuedAt": "2025-10-08",
+    "dueAt": "2025-10-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00058",
+    "bookId": "BK074",
+    "memberId": "MB0104",
+    "issuedAt": "2025-10-24",
+    "dueAt": "2025-11-07",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00059",
+    "bookId": "BK055",
+    "memberId": "MB0126",
+    "issuedAt": "2025-10-07",
+    "dueAt": "2025-10-21",
+    "returnedAt": "2025-10-16",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00060",
+    "bookId": "BK078",
+    "memberId": "MB0101",
+    "issuedAt": "2025-07-26",
+    "dueAt": "2025-08-09",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00061",
+    "bookId": "BK068",
+    "memberId": "MB0125",
+    "issuedAt": "2025-11-13",
+    "dueAt": "2025-11-27",
+    "returnedAt": "2025-11-29",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00062",
+    "bookId": "BK020",
+    "memberId": "MB0109",
+    "issuedAt": "2025-12-09",
+    "dueAt": "2025-12-23",
+    "returnedAt": "2025-12-29",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00063",
+    "bookId": "BK038",
+    "memberId": "MB0114",
+    "issuedAt": "2025-01-19",
+    "dueAt": "2025-02-02",
+    "returnedAt": "2025-01-28",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00064",
+    "bookId": "BK056",
+    "memberId": "MB0116",
+    "issuedAt": "2025-05-05",
+    "dueAt": "2025-05-19",
+    "returnedAt": "2025-05-09",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00065",
+    "bookId": "BK022",
+    "memberId": "MB0149",
+    "issuedAt": "2025-06-17",
+    "dueAt": "2025-07-01",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00066",
+    "bookId": "BK065",
+    "memberId": "MB0113",
+    "issuedAt": "2025-07-25",
+    "dueAt": "2025-08-08",
+    "returnedAt": "2025-07-29",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00067",
+    "bookId": "BK017",
+    "memberId": "MB0032",
+    "issuedAt": "2025-03-04",
+    "dueAt": "2025-03-18",
+    "returnedAt": "2025-03-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00068",
+    "bookId": "BK074",
+    "memberId": "MB0050",
+    "issuedAt": "2025-11-11",
+    "dueAt": "2025-11-25",
+    "returnedAt": "2025-11-24",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00069",
+    "bookId": "BK055",
+    "memberId": "MB0050",
+    "issuedAt": "2025-06-14",
+    "dueAt": "2025-06-28",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00070",
+    "bookId": "BK017",
+    "memberId": "MB0057",
+    "issuedAt": "2025-02-02",
+    "dueAt": "2025-02-16",
+    "returnedAt": "2025-02-20",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00071",
+    "bookId": "BK065",
+    "memberId": "MB0131",
+    "issuedAt": "2025-04-07",
+    "dueAt": "2025-04-21",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00072",
+    "bookId": "BK080",
+    "memberId": "MB0117",
+    "issuedAt": "2025-02-22",
+    "dueAt": "2025-03-08",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00073",
+    "bookId": "BK067",
+    "memberId": "MB0086",
+    "issuedAt": "2025-06-10",
+    "dueAt": "2025-06-24",
+    "returnedAt": "2025-06-13",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00074",
+    "bookId": "BK037",
+    "memberId": "MB0016",
+    "issuedAt": "2025-01-10",
+    "dueAt": "2025-01-24",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00075",
+    "bookId": "BK063",
+    "memberId": "MB0092",
+    "issuedAt": "2025-09-01",
+    "dueAt": "2025-09-15",
+    "returnedAt": "2025-09-20",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00076",
+    "bookId": "BK048",
+    "memberId": "MB0018",
+    "issuedAt": "2025-08-02",
+    "dueAt": "2025-08-16",
+    "returnedAt": "2025-08-20",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00077",
+    "bookId": "BK066",
+    "memberId": "MB0015",
+    "issuedAt": "2025-01-06",
+    "dueAt": "2025-01-20",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00078",
+    "bookId": "BK066",
+    "memberId": "MB0125",
+    "issuedAt": "2025-02-11",
+    "dueAt": "2025-02-25",
+    "returnedAt": "2025-02-26",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00079",
+    "bookId": "BK042",
+    "memberId": "MB0045",
+    "issuedAt": "2025-05-23",
+    "dueAt": "2025-06-06",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00080",
+    "bookId": "BK074",
+    "memberId": "MB0059",
+    "issuedAt": "2025-07-16",
+    "dueAt": "2025-07-30",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00081",
+    "bookId": "BK073",
+    "memberId": "MB0148",
+    "issuedAt": "2025-02-23",
+    "dueAt": "2025-03-09",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00082",
+    "bookId": "BK004",
+    "memberId": "MB0123",
+    "issuedAt": "2025-05-16",
+    "dueAt": "2025-05-30",
+    "returnedAt": "2025-05-31",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00083",
+    "bookId": "BK025",
+    "memberId": "MB0024",
+    "issuedAt": "2025-03-30",
+    "dueAt": "2025-04-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00084",
+    "bookId": "BK049",
+    "memberId": "MB0008",
+    "issuedAt": "2025-05-02",
+    "dueAt": "2025-05-16",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00085",
+    "bookId": "BK038",
+    "memberId": "MB0007",
+    "issuedAt": "2025-06-16",
+    "dueAt": "2025-06-30",
+    "returnedAt": "2025-06-30",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00086",
+    "bookId": "BK060",
+    "memberId": "MB0098",
+    "issuedAt": "2025-02-14",
+    "dueAt": "2025-02-28",
+    "returnedAt": "2025-03-01",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00087",
+    "bookId": "BK077",
+    "memberId": "MB0148",
+    "issuedAt": "2025-07-08",
+    "dueAt": "2025-07-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00088",
+    "bookId": "BK054",
+    "memberId": "MB0094",
+    "issuedAt": "2025-01-06",
+    "dueAt": "2025-01-20",
+    "returnedAt": "2025-01-08",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00089",
+    "bookId": "BK009",
+    "memberId": "MB0144",
+    "issuedAt": "2025-09-07",
+    "dueAt": "2025-09-21",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00090",
+    "bookId": "BK062",
+    "memberId": "MB0149",
+    "issuedAt": "2025-07-24",
+    "dueAt": "2025-08-07",
+    "returnedAt": "2025-08-07",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00091",
+    "bookId": "BK060",
+    "memberId": "MB0079",
+    "issuedAt": "2025-02-08",
+    "dueAt": "2025-02-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00092",
+    "bookId": "BK059",
+    "memberId": "MB0009",
+    "issuedAt": "2025-02-24",
+    "dueAt": "2025-03-10",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00093",
+    "bookId": "BK070",
+    "memberId": "MB0061",
+    "issuedAt": "2025-08-03",
+    "dueAt": "2025-08-17",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00094",
+    "bookId": "BK041",
+    "memberId": "MB0139",
+    "issuedAt": "2025-08-26",
+    "dueAt": "2025-09-09",
+    "returnedAt": "2025-08-31",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00095",
+    "bookId": "BK042",
+    "memberId": "MB0128",
+    "issuedAt": "2025-12-04",
+    "dueAt": "2025-12-18",
+    "returnedAt": "2025-12-24",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00096",
+    "bookId": "BK014",
+    "memberId": "MB0065",
+    "issuedAt": "2025-02-17",
+    "dueAt": "2025-03-03",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00097",
+    "bookId": "BK037",
+    "memberId": "MB0038",
+    "issuedAt": "2025-10-29",
+    "dueAt": "2025-11-12",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00098",
+    "bookId": "BK062",
+    "memberId": "MB0070",
+    "issuedAt": "2025-12-13",
+    "dueAt": "2025-12-27",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00099",
+    "bookId": "BK057",
+    "memberId": "MB0027",
+    "issuedAt": "2025-11-19",
+    "dueAt": "2025-12-03",
+    "returnedAt": "2025-12-10",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00100",
+    "bookId": "BK032",
+    "memberId": "MB0056",
+    "issuedAt": "2025-01-23",
+    "dueAt": "2025-02-06",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00101",
+    "bookId": "BK079",
+    "memberId": "MB0072",
+    "issuedAt": "2025-03-01",
+    "dueAt": "2025-03-15",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00102",
+    "bookId": "BK042",
+    "memberId": "MB0060",
+    "issuedAt": "2025-06-25",
+    "dueAt": "2025-07-09",
+    "returnedAt": "2025-06-26",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00103",
+    "bookId": "BK023",
+    "memberId": "MB0088",
+    "issuedAt": "2025-06-01",
+    "dueAt": "2025-06-15",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00104",
+    "bookId": "BK027",
+    "memberId": "MB0144",
+    "issuedAt": "2025-03-11",
+    "dueAt": "2025-03-25",
+    "returnedAt": "2025-03-27",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00105",
+    "bookId": "BK066",
+    "memberId": "MB0012",
+    "issuedAt": "2025-04-17",
+    "dueAt": "2025-05-01",
+    "returnedAt": "2025-05-07",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00106",
+    "bookId": "BK047",
+    "memberId": "MB0135",
+    "issuedAt": "2025-07-27",
+    "dueAt": "2025-08-10",
+    "returnedAt": "2025-08-20",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00107",
+    "bookId": "BK046",
+    "memberId": "MB0080",
+    "issuedAt": "2025-05-28",
+    "dueAt": "2025-06-11",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00108",
+    "bookId": "BK039",
+    "memberId": "MB0122",
+    "issuedAt": "2025-12-14",
+    "dueAt": "2025-12-28",
+    "returnedAt": "2025-12-16",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00109",
+    "bookId": "BK034",
+    "memberId": "MB0074",
+    "issuedAt": "2025-01-18",
+    "dueAt": "2025-02-01",
+    "returnedAt": "2025-02-05",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00110",
+    "bookId": "BK016",
+    "memberId": "MB0004",
+    "issuedAt": "2025-04-30",
+    "dueAt": "2025-05-14",
+    "returnedAt": "2025-05-23",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00111",
+    "bookId": "BK062",
+    "memberId": "MB0001",
+    "issuedAt": "2025-08-07",
+    "dueAt": "2025-08-21",
+    "returnedAt": "2025-08-30",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00112",
+    "bookId": "BK060",
+    "memberId": "MB0063",
+    "issuedAt": "2025-07-21",
+    "dueAt": "2025-08-04",
+    "returnedAt": "2025-07-29",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00113",
+    "bookId": "BK075",
+    "memberId": "MB0117",
+    "issuedAt": "2025-03-12",
+    "dueAt": "2025-03-26",
+    "returnedAt": "2025-03-21",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00114",
+    "bookId": "BK059",
+    "memberId": "MB0080",
+    "issuedAt": "2025-11-20",
+    "dueAt": "2025-12-04",
+    "returnedAt": "2025-12-04",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00115",
+    "bookId": "BK001",
+    "memberId": "MB0035",
+    "issuedAt": "2025-06-28",
+    "dueAt": "2025-07-12",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00116",
+    "bookId": "BK026",
+    "memberId": "MB0063",
+    "issuedAt": "2025-10-26",
+    "dueAt": "2025-11-09",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00117",
+    "bookId": "BK026",
+    "memberId": "MB0062",
+    "issuedAt": "2025-05-09",
+    "dueAt": "2025-05-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00118",
+    "bookId": "BK076",
+    "memberId": "MB0036",
+    "issuedAt": "2025-09-24",
+    "dueAt": "2025-10-08",
+    "returnedAt": "2025-09-29",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00119",
+    "bookId": "BK074",
+    "memberId": "MB0012",
+    "issuedAt": "2025-09-29",
+    "dueAt": "2025-10-13",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00120",
+    "bookId": "BK061",
+    "memberId": "MB0009",
+    "issuedAt": "2025-06-20",
+    "dueAt": "2025-07-04",
+    "returnedAt": "2025-06-28",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00121",
+    "bookId": "BK017",
+    "memberId": "MB0008",
+    "issuedAt": "2025-06-14",
+    "dueAt": "2025-06-28",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00122",
+    "bookId": "BK066",
+    "memberId": "MB0146",
+    "issuedAt": "2025-04-11",
+    "dueAt": "2025-04-25",
+    "returnedAt": "2025-04-16",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00123",
+    "bookId": "BK072",
+    "memberId": "MB0132",
+    "issuedAt": "2025-04-08",
+    "dueAt": "2025-04-22",
+    "returnedAt": "2025-04-25",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00124",
+    "bookId": "BK018",
+    "memberId": "MB0007",
+    "issuedAt": "2025-07-02",
+    "dueAt": "2025-07-16",
+    "returnedAt": "2025-07-06",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00125",
+    "bookId": "BK064",
+    "memberId": "MB0017",
+    "issuedAt": "2025-08-27",
+    "dueAt": "2025-09-10",
+    "returnedAt": "2025-09-05",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00126",
+    "bookId": "BK050",
+    "memberId": "MB0056",
+    "issuedAt": "2025-04-12",
+    "dueAt": "2025-04-26",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00127",
+    "bookId": "BK078",
+    "memberId": "MB0097",
+    "issuedAt": "2025-03-04",
+    "dueAt": "2025-03-18",
+    "returnedAt": "2025-03-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00128",
+    "bookId": "BK067",
+    "memberId": "MB0112",
+    "issuedAt": "2025-03-24",
+    "dueAt": "2025-04-07",
+    "returnedAt": "2025-03-27",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00129",
+    "bookId": "BK039",
+    "memberId": "MB0133",
+    "issuedAt": "2025-09-04",
+    "dueAt": "2025-09-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00130",
+    "bookId": "BK003",
+    "memberId": "MB0027",
+    "issuedAt": "2025-06-15",
+    "dueAt": "2025-06-29",
+    "returnedAt": "2025-06-24",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00131",
+    "bookId": "BK049",
+    "memberId": "MB0113",
+    "issuedAt": "2025-04-21",
+    "dueAt": "2025-05-05",
+    "returnedAt": "2025-05-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00132",
+    "bookId": "BK052",
+    "memberId": "MB0140",
+    "issuedAt": "2025-01-05",
+    "dueAt": "2025-01-19",
+    "returnedAt": "2025-01-28",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00133",
+    "bookId": "BK065",
+    "memberId": "MB0097",
+    "issuedAt": "2025-03-05",
+    "dueAt": "2025-03-19",
+    "returnedAt": "2025-03-28",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00134",
+    "bookId": "BK079",
+    "memberId": "MB0111",
+    "issuedAt": "2025-04-15",
+    "dueAt": "2025-04-29",
+    "returnedAt": "2025-05-05",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00135",
+    "bookId": "BK060",
+    "memberId": "MB0013",
+    "issuedAt": "2025-06-24",
+    "dueAt": "2025-07-08",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00136",
+    "bookId": "BK050",
+    "memberId": "MB0109",
+    "issuedAt": "2025-01-06",
+    "dueAt": "2025-01-20",
+    "returnedAt": "2025-01-17",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00137",
+    "bookId": "BK078",
+    "memberId": "MB0041",
+    "issuedAt": "2025-08-09",
+    "dueAt": "2025-08-23",
+    "returnedAt": "2025-08-27",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00138",
+    "bookId": "BK077",
+    "memberId": "MB0121",
+    "issuedAt": "2025-09-10",
+    "dueAt": "2025-09-24",
+    "returnedAt": "2025-09-17",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00139",
+    "bookId": "BK024",
+    "memberId": "MB0049",
+    "issuedAt": "2025-05-02",
+    "dueAt": "2025-05-16",
+    "returnedAt": "2025-05-06",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00140",
+    "bookId": "BK020",
+    "memberId": "MB0133",
+    "issuedAt": "2025-09-15",
+    "dueAt": "2025-09-29",
+    "returnedAt": "2025-09-22",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00141",
+    "bookId": "BK060",
+    "memberId": "MB0095",
+    "issuedAt": "2025-09-23",
+    "dueAt": "2025-10-07",
+    "returnedAt": "2025-10-15",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00142",
+    "bookId": "BK040",
+    "memberId": "MB0060",
+    "issuedAt": "2025-02-28",
+    "dueAt": "2025-03-14",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00143",
+    "bookId": "BK037",
+    "memberId": "MB0068",
+    "issuedAt": "2025-02-23",
+    "dueAt": "2025-03-09",
+    "returnedAt": "2025-03-18",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00144",
+    "bookId": "BK059",
+    "memberId": "MB0076",
+    "issuedAt": "2025-09-09",
+    "dueAt": "2025-09-23",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00145",
+    "bookId": "BK030",
+    "memberId": "MB0141",
+    "issuedAt": "2025-12-08",
+    "dueAt": "2025-12-22",
+    "returnedAt": "2025-12-30",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00146",
+    "bookId": "BK067",
+    "memberId": "MB0131",
+    "issuedAt": "2025-04-29",
+    "dueAt": "2025-05-13",
+    "returnedAt": "2025-05-19",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00147",
+    "bookId": "BK008",
+    "memberId": "MB0078",
+    "issuedAt": "2025-05-07",
+    "dueAt": "2025-05-21",
+    "returnedAt": "2025-05-19",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00148",
+    "bookId": "BK021",
+    "memberId": "MB0089",
+    "issuedAt": "2025-06-29",
+    "dueAt": "2025-07-13",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00149",
+    "bookId": "BK045",
+    "memberId": "MB0012",
+    "issuedAt": "2025-11-04",
+    "dueAt": "2025-11-18",
+    "returnedAt": "2025-11-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00150",
+    "bookId": "BK077",
+    "memberId": "MB0067",
+    "issuedAt": "2025-06-05",
+    "dueAt": "2025-06-19",
+    "returnedAt": "2025-06-12",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00151",
+    "bookId": "BK059",
+    "memberId": "MB0055",
+    "issuedAt": "2025-12-11",
+    "dueAt": "2025-12-25",
+    "returnedAt": "2026-01-03",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00152",
+    "bookId": "BK061",
+    "memberId": "MB0106",
+    "issuedAt": "2025-04-08",
+    "dueAt": "2025-04-22",
+    "returnedAt": "2025-04-22",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00153",
+    "bookId": "BK077",
+    "memberId": "MB0032",
+    "issuedAt": "2025-10-06",
+    "dueAt": "2025-10-20",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00154",
+    "bookId": "BK070",
+    "memberId": "MB0040",
+    "issuedAt": "2025-03-11",
+    "dueAt": "2025-03-25",
+    "returnedAt": "2025-03-19",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00155",
+    "bookId": "BK073",
+    "memberId": "MB0045",
+    "issuedAt": "2025-03-08",
+    "dueAt": "2025-03-22",
+    "returnedAt": "2025-04-02",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00156",
+    "bookId": "BK065",
+    "memberId": "MB0091",
+    "issuedAt": "2025-10-16",
+    "dueAt": "2025-10-30",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00157",
+    "bookId": "BK026",
+    "memberId": "MB0075",
+    "issuedAt": "2025-02-10",
+    "dueAt": "2025-02-24",
+    "returnedAt": "2025-03-04",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00158",
+    "bookId": "BK063",
+    "memberId": "MB0130",
+    "issuedAt": "2025-10-02",
+    "dueAt": "2025-10-16",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00159",
+    "bookId": "BK072",
+    "memberId": "MB0113",
+    "issuedAt": "2025-07-12",
+    "dueAt": "2025-07-26",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00160",
+    "bookId": "BK028",
+    "memberId": "MB0108",
+    "issuedAt": "2025-06-24",
+    "dueAt": "2025-07-08",
+    "returnedAt": "2025-07-08",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00161",
+    "bookId": "BK044",
+    "memberId": "MB0068",
+    "issuedAt": "2025-12-17",
+    "dueAt": "2025-12-31",
+    "returnedAt": "2025-12-27",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00162",
+    "bookId": "BK020",
+    "memberId": "MB0019",
+    "issuedAt": "2025-05-16",
+    "dueAt": "2025-05-30",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00163",
+    "bookId": "BK033",
+    "memberId": "MB0030",
+    "issuedAt": "2025-11-20",
+    "dueAt": "2025-12-04",
+    "returnedAt": "2025-12-03",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00164",
+    "bookId": "BK032",
+    "memberId": "MB0067",
+    "issuedAt": "2025-02-18",
+    "dueAt": "2025-03-04",
+    "returnedAt": "2025-02-23",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00165",
+    "bookId": "BK078",
+    "memberId": "MB0066",
+    "issuedAt": "2025-07-14",
+    "dueAt": "2025-07-28",
+    "returnedAt": "2025-08-07",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00166",
+    "bookId": "BK055",
+    "memberId": "MB0094",
+    "issuedAt": "2025-01-17",
+    "dueAt": "2025-01-31",
+    "returnedAt": "2025-01-19",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00167",
+    "bookId": "BK049",
+    "memberId": "MB0122",
+    "issuedAt": "2025-10-05",
+    "dueAt": "2025-10-19",
+    "returnedAt": "2025-10-08",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00168",
+    "bookId": "BK062",
+    "memberId": "MB0004",
+    "issuedAt": "2025-01-30",
+    "dueAt": "2025-02-13",
+    "returnedAt": "2025-02-17",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00169",
+    "bookId": "BK075",
+    "memberId": "MB0068",
+    "issuedAt": "2025-04-20",
+    "dueAt": "2025-05-04",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00170",
+    "bookId": "BK039",
+    "memberId": "MB0068",
+    "issuedAt": "2025-08-21",
+    "dueAt": "2025-09-04",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00171",
+    "bookId": "BK079",
+    "memberId": "MB0044",
+    "issuedAt": "2025-06-03",
+    "dueAt": "2025-06-17",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00172",
+    "bookId": "BK077",
+    "memberId": "MB0057",
+    "issuedAt": "2025-04-01",
+    "dueAt": "2025-04-15",
+    "returnedAt": "2025-04-15",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00173",
+    "bookId": "BK015",
+    "memberId": "MB0143",
+    "issuedAt": "2025-08-24",
+    "dueAt": "2025-09-07",
+    "returnedAt": "2025-09-01",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00174",
+    "bookId": "BK015",
+    "memberId": "MB0122",
+    "issuedAt": "2025-08-29",
+    "dueAt": "2025-09-12",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00175",
+    "bookId": "BK056",
+    "memberId": "MB0008",
+    "issuedAt": "2025-02-11",
+    "dueAt": "2025-02-25",
+    "returnedAt": "2025-02-16",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00176",
+    "bookId": "BK054",
+    "memberId": "MB0075",
+    "issuedAt": "2025-04-23",
+    "dueAt": "2025-05-07",
+    "returnedAt": "2025-05-05",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00177",
+    "bookId": "BK043",
+    "memberId": "MB0056",
+    "issuedAt": "2025-03-04",
+    "dueAt": "2025-03-18",
+    "returnedAt": "2025-03-05",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00178",
+    "bookId": "BK047",
+    "memberId": "MB0109",
+    "issuedAt": "2025-11-20",
+    "dueAt": "2025-12-04",
+    "returnedAt": "2025-11-28",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00179",
+    "bookId": "BK065",
+    "memberId": "MB0008",
+    "issuedAt": "2025-04-28",
+    "dueAt": "2025-05-12",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00180",
+    "bookId": "BK071",
+    "memberId": "MB0132",
+    "issuedAt": "2025-06-12",
+    "dueAt": "2025-06-26",
+    "returnedAt": "2025-06-14",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00181",
+    "bookId": "BK025",
+    "memberId": "MB0046",
+    "issuedAt": "2025-05-12",
+    "dueAt": "2025-05-26",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00182",
+    "bookId": "BK016",
+    "memberId": "MB0067",
+    "issuedAt": "2025-07-22",
+    "dueAt": "2025-08-05",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00183",
+    "bookId": "BK011",
+    "memberId": "MB0047",
+    "issuedAt": "2025-04-14",
+    "dueAt": "2025-04-28",
+    "returnedAt": "2025-04-28",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00184",
+    "bookId": "BK021",
+    "memberId": "MB0131",
+    "issuedAt": "2025-08-30",
+    "dueAt": "2025-09-13",
+    "returnedAt": "2025-09-07",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00185",
+    "bookId": "BK078",
+    "memberId": "MB0072",
+    "issuedAt": "2025-01-31",
+    "dueAt": "2025-02-14",
+    "returnedAt": "2025-02-03",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00186",
+    "bookId": "BK009",
+    "memberId": "MB0016",
+    "issuedAt": "2025-11-07",
+    "dueAt": "2025-11-21",
+    "returnedAt": "2025-11-16",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00187",
+    "bookId": "BK066",
+    "memberId": "MB0150",
+    "issuedAt": "2025-12-07",
+    "dueAt": "2025-12-21",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00188",
+    "bookId": "BK047",
+    "memberId": "MB0063",
+    "issuedAt": "2025-07-27",
+    "dueAt": "2025-08-10",
+    "returnedAt": "2025-07-31",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00189",
+    "bookId": "BK008",
+    "memberId": "MB0110",
+    "issuedAt": "2025-06-12",
+    "dueAt": "2025-06-26",
+    "returnedAt": "2025-06-26",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00190",
+    "bookId": "BK033",
+    "memberId": "MB0072",
+    "issuedAt": "2025-09-28",
+    "dueAt": "2025-10-12",
+    "returnedAt": "2025-10-06",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00191",
+    "bookId": "BK067",
+    "memberId": "MB0105",
+    "issuedAt": "2025-01-11",
+    "dueAt": "2025-01-25",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00192",
+    "bookId": "BK055",
+    "memberId": "MB0127",
+    "issuedAt": "2025-07-22",
+    "dueAt": "2025-08-05",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00193",
+    "bookId": "BK010",
+    "memberId": "MB0068",
+    "issuedAt": "2025-09-05",
+    "dueAt": "2025-09-19",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00194",
+    "bookId": "BK041",
+    "memberId": "MB0141",
+    "issuedAt": "2025-06-08",
+    "dueAt": "2025-06-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00195",
+    "bookId": "BK043",
+    "memberId": "MB0141",
+    "issuedAt": "2025-05-20",
+    "dueAt": "2025-06-03",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00196",
+    "bookId": "BK055",
+    "memberId": "MB0043",
+    "issuedAt": "2025-04-02",
+    "dueAt": "2025-04-16",
+    "returnedAt": "2025-04-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00197",
+    "bookId": "BK031",
+    "memberId": "MB0067",
+    "issuedAt": "2025-02-09",
+    "dueAt": "2025-02-23",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00198",
+    "bookId": "BK018",
+    "memberId": "MB0078",
+    "issuedAt": "2025-06-13",
+    "dueAt": "2025-06-27",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00199",
+    "bookId": "BK036",
+    "memberId": "MB0048",
+    "issuedAt": "2025-10-17",
+    "dueAt": "2025-10-31",
+    "returnedAt": "2025-10-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00200",
+    "bookId": "BK050",
+    "memberId": "MB0098",
+    "issuedAt": "2025-12-02",
+    "dueAt": "2025-12-16",
+    "returnedAt": "2025-12-14",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00201",
+    "bookId": "BK030",
+    "memberId": "MB0051",
+    "issuedAt": "2025-05-24",
+    "dueAt": "2025-06-07",
+    "returnedAt": "2025-05-31",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00202",
+    "bookId": "BK044",
+    "memberId": "MB0043",
+    "issuedAt": "2025-06-09",
+    "dueAt": "2025-06-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00203",
+    "bookId": "BK066",
+    "memberId": "MB0059",
+    "issuedAt": "2025-07-20",
+    "dueAt": "2025-08-03",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00204",
+    "bookId": "BK046",
+    "memberId": "MB0038",
+    "issuedAt": "2025-08-08",
+    "dueAt": "2025-08-22",
+    "returnedAt": "2025-08-12",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00205",
+    "bookId": "BK024",
+    "memberId": "MB0142",
+    "issuedAt": "2025-09-24",
+    "dueAt": "2025-10-08",
+    "returnedAt": "2025-10-01",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00206",
+    "bookId": "BK050",
+    "memberId": "MB0116",
+    "issuedAt": "2025-04-17",
+    "dueAt": "2025-05-01",
+    "returnedAt": "2025-05-03",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00207",
+    "bookId": "BK076",
+    "memberId": "MB0108",
+    "issuedAt": "2025-01-19",
+    "dueAt": "2025-02-02",
+    "returnedAt": "2025-01-27",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00208",
+    "bookId": "BK048",
+    "memberId": "MB0028",
+    "issuedAt": "2025-09-05",
+    "dueAt": "2025-09-19",
+    "returnedAt": "2025-09-30",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00209",
+    "bookId": "BK035",
+    "memberId": "MB0134",
+    "issuedAt": "2025-02-28",
+    "dueAt": "2025-03-14",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00210",
+    "bookId": "BK059",
+    "memberId": "MB0128",
+    "issuedAt": "2025-04-10",
+    "dueAt": "2025-04-24",
+    "returnedAt": "2025-04-27",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00211",
+    "bookId": "BK010",
+    "memberId": "MB0145",
+    "issuedAt": "2025-08-13",
+    "dueAt": "2025-08-27",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00212",
+    "bookId": "BK024",
+    "memberId": "MB0138",
+    "issuedAt": "2025-05-10",
+    "dueAt": "2025-05-24",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00213",
+    "bookId": "BK029",
+    "memberId": "MB0094",
+    "issuedAt": "2025-08-19",
+    "dueAt": "2025-09-02",
+    "returnedAt": "2025-08-31",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00214",
+    "bookId": "BK055",
+    "memberId": "MB0076",
+    "issuedAt": "2025-04-16",
+    "dueAt": "2025-04-30",
+    "returnedAt": "2025-04-30",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00215",
+    "bookId": "BK008",
+    "memberId": "MB0095",
+    "issuedAt": "2025-07-08",
+    "dueAt": "2025-07-22",
+    "returnedAt": "2025-07-21",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00216",
+    "bookId": "BK022",
+    "memberId": "MB0026",
+    "issuedAt": "2025-01-09",
+    "dueAt": "2025-01-23",
+    "returnedAt": "2025-01-25",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00217",
+    "bookId": "BK027",
+    "memberId": "MB0027",
+    "issuedAt": "2025-01-28",
+    "dueAt": "2025-02-11",
+    "returnedAt": "2025-02-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00218",
+    "bookId": "BK038",
+    "memberId": "MB0044",
+    "issuedAt": "2025-08-13",
+    "dueAt": "2025-08-27",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00219",
+    "bookId": "BK057",
+    "memberId": "MB0082",
+    "issuedAt": "2025-03-11",
+    "dueAt": "2025-03-25",
+    "returnedAt": "2025-04-02",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00220",
+    "bookId": "BK034",
+    "memberId": "MB0123",
+    "issuedAt": "2025-07-09",
+    "dueAt": "2025-07-23",
+    "returnedAt": "2025-07-31",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00221",
+    "bookId": "BK001",
+    "memberId": "MB0130",
+    "issuedAt": "2025-04-25",
+    "dueAt": "2025-05-09",
+    "returnedAt": "2025-05-05",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00222",
+    "bookId": "BK036",
+    "memberId": "MB0051",
+    "issuedAt": "2025-11-19",
+    "dueAt": "2025-12-03",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00223",
+    "bookId": "BK001",
+    "memberId": "MB0073",
+    "issuedAt": "2025-05-27",
+    "dueAt": "2025-06-10",
+    "returnedAt": "2025-06-15",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00224",
+    "bookId": "BK013",
+    "memberId": "MB0020",
+    "issuedAt": "2025-08-15",
+    "dueAt": "2025-08-29",
+    "returnedAt": "2025-08-31",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00225",
+    "bookId": "BK018",
+    "memberId": "MB0129",
+    "issuedAt": "2025-11-02",
+    "dueAt": "2025-11-16",
+    "returnedAt": "2025-11-05",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00226",
+    "bookId": "BK036",
+    "memberId": "MB0112",
+    "issuedAt": "2025-05-30",
+    "dueAt": "2025-06-13",
+    "returnedAt": "2025-06-18",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00227",
+    "bookId": "BK072",
+    "memberId": "MB0128",
+    "issuedAt": "2025-10-19",
+    "dueAt": "2025-11-02",
+    "returnedAt": "2025-11-11",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00228",
+    "bookId": "BK038",
+    "memberId": "MB0013",
+    "issuedAt": "2025-08-25",
+    "dueAt": "2025-09-08",
+    "returnedAt": "2025-09-15",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00229",
+    "bookId": "BK074",
+    "memberId": "MB0073",
+    "issuedAt": "2025-02-11",
+    "dueAt": "2025-02-25",
+    "returnedAt": "2025-02-17",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00230",
+    "bookId": "BK063",
+    "memberId": "MB0038",
+    "issuedAt": "2025-01-16",
+    "dueAt": "2025-01-30",
+    "returnedAt": "2025-01-24",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00231",
+    "bookId": "BK061",
+    "memberId": "MB0066",
+    "issuedAt": "2025-08-26",
+    "dueAt": "2025-09-09",
+    "returnedAt": "2025-09-11",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00232",
+    "bookId": "BK080",
+    "memberId": "MB0082",
+    "issuedAt": "2025-09-02",
+    "dueAt": "2025-09-16",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00233",
+    "bookId": "BK008",
+    "memberId": "MB0010",
+    "issuedAt": "2025-07-01",
+    "dueAt": "2025-07-15",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00234",
+    "bookId": "BK005",
+    "memberId": "MB0071",
+    "issuedAt": "2025-09-08",
+    "dueAt": "2025-09-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00235",
+    "bookId": "BK075",
+    "memberId": "MB0094",
+    "issuedAt": "2025-05-12",
+    "dueAt": "2025-05-26",
+    "returnedAt": "2025-05-26",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00236",
+    "bookId": "BK049",
+    "memberId": "MB0115",
+    "issuedAt": "2025-12-01",
+    "dueAt": "2025-12-15",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00237",
+    "bookId": "BK071",
+    "memberId": "MB0079",
+    "issuedAt": "2025-05-02",
+    "dueAt": "2025-05-16",
+    "returnedAt": "2025-05-17",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00238",
+    "bookId": "BK028",
+    "memberId": "MB0013",
+    "issuedAt": "2025-02-08",
+    "dueAt": "2025-02-22",
+    "returnedAt": "2025-02-27",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00239",
+    "bookId": "BK079",
+    "memberId": "MB0074",
+    "issuedAt": "2025-03-17",
+    "dueAt": "2025-03-31",
+    "returnedAt": "2025-03-26",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00240",
+    "bookId": "BK059",
+    "memberId": "MB0150",
+    "issuedAt": "2025-07-22",
+    "dueAt": "2025-08-05",
+    "returnedAt": "2025-08-11",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00241",
+    "bookId": "BK027",
+    "memberId": "MB0141",
+    "issuedAt": "2025-06-29",
+    "dueAt": "2025-07-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00242",
+    "bookId": "BK009",
+    "memberId": "MB0023",
+    "issuedAt": "2025-06-12",
+    "dueAt": "2025-06-26",
+    "returnedAt": "2025-06-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00243",
+    "bookId": "BK036",
+    "memberId": "MB0027",
+    "issuedAt": "2025-03-26",
+    "dueAt": "2025-04-09",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00244",
+    "bookId": "BK021",
+    "memberId": "MB0035",
+    "issuedAt": "2025-11-08",
+    "dueAt": "2025-11-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00245",
+    "bookId": "BK070",
+    "memberId": "MB0022",
+    "issuedAt": "2025-12-17",
+    "dueAt": "2025-12-31",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00246",
+    "bookId": "BK035",
+    "memberId": "MB0013",
+    "issuedAt": "2025-02-06",
+    "dueAt": "2025-02-20",
+    "returnedAt": "2025-02-19",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00247",
+    "bookId": "BK046",
+    "memberId": "MB0034",
+    "issuedAt": "2025-10-21",
+    "dueAt": "2025-11-04",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00248",
+    "bookId": "BK058",
+    "memberId": "MB0041",
+    "issuedAt": "2025-02-09",
+    "dueAt": "2025-02-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00249",
+    "bookId": "BK080",
+    "memberId": "MB0031",
+    "issuedAt": "2025-04-30",
+    "dueAt": "2025-05-14",
+    "returnedAt": "2025-05-15",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00250",
+    "bookId": "BK009",
+    "memberId": "MB0124",
+    "issuedAt": "2025-04-30",
+    "dueAt": "2025-05-14",
+    "returnedAt": "2025-05-22",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00251",
+    "bookId": "BK024",
+    "memberId": "MB0110",
+    "issuedAt": "2025-06-27",
+    "dueAt": "2025-07-11",
+    "returnedAt": "2025-07-12",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00252",
+    "bookId": "BK079",
+    "memberId": "MB0108",
+    "issuedAt": "2025-08-18",
+    "dueAt": "2025-09-01",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00253",
+    "bookId": "BK020",
+    "memberId": "MB0082",
+    "issuedAt": "2025-02-26",
+    "dueAt": "2025-03-12",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00254",
+    "bookId": "BK052",
+    "memberId": "MB0102",
+    "issuedAt": "2025-11-08",
+    "dueAt": "2025-11-22",
+    "returnedAt": "2025-11-15",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00255",
+    "bookId": "BK059",
+    "memberId": "MB0068",
+    "issuedAt": "2025-01-05",
+    "dueAt": "2025-01-19",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00256",
+    "bookId": "BK044",
+    "memberId": "MB0015",
+    "issuedAt": "2025-07-10",
+    "dueAt": "2025-07-24",
+    "returnedAt": "2025-07-28",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00257",
+    "bookId": "BK004",
+    "memberId": "MB0076",
+    "issuedAt": "2025-02-23",
+    "dueAt": "2025-03-09",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00258",
+    "bookId": "BK060",
+    "memberId": "MB0002",
+    "issuedAt": "2025-06-21",
+    "dueAt": "2025-07-05",
+    "returnedAt": "2025-07-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00259",
+    "bookId": "BK058",
+    "memberId": "MB0035",
+    "issuedAt": "2025-11-30",
+    "dueAt": "2025-12-14",
+    "returnedAt": "2025-12-06",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00260",
+    "bookId": "BK037",
+    "memberId": "MB0030",
+    "issuedAt": "2025-03-26",
+    "dueAt": "2025-04-09",
+    "returnedAt": "2025-04-08",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00261",
+    "bookId": "BK037",
+    "memberId": "MB0057",
+    "issuedAt": "2025-01-16",
+    "dueAt": "2025-01-30",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00262",
+    "bookId": "BK013",
+    "memberId": "MB0059",
+    "issuedAt": "2025-07-01",
+    "dueAt": "2025-07-15",
+    "returnedAt": "2025-07-09",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00263",
+    "bookId": "BK050",
+    "memberId": "MB0039",
+    "issuedAt": "2025-03-01",
+    "dueAt": "2025-03-15",
+    "returnedAt": "2025-03-02",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00264",
+    "bookId": "BK050",
+    "memberId": "MB0136",
+    "issuedAt": "2025-09-30",
+    "dueAt": "2025-10-14",
+    "returnedAt": "2025-10-10",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00265",
+    "bookId": "BK067",
+    "memberId": "MB0046",
+    "issuedAt": "2025-07-19",
+    "dueAt": "2025-08-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00266",
+    "bookId": "BK033",
+    "memberId": "MB0035",
+    "issuedAt": "2025-08-11",
+    "dueAt": "2025-08-25",
+    "returnedAt": "2025-09-02",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00267",
+    "bookId": "BK049",
+    "memberId": "MB0098",
+    "issuedAt": "2025-03-20",
+    "dueAt": "2025-04-03",
+    "returnedAt": "2025-04-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00268",
+    "bookId": "BK043",
+    "memberId": "MB0102",
+    "issuedAt": "2025-10-22",
+    "dueAt": "2025-11-05",
+    "returnedAt": "2025-11-14",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00269",
+    "bookId": "BK025",
+    "memberId": "MB0079",
+    "issuedAt": "2025-08-13",
+    "dueAt": "2025-08-27",
+    "returnedAt": "2025-08-25",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00270",
+    "bookId": "BK018",
+    "memberId": "MB0004",
+    "issuedAt": "2025-06-06",
+    "dueAt": "2025-06-20",
+    "returnedAt": "2025-06-24",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00271",
+    "bookId": "BK021",
+    "memberId": "MB0036",
+    "issuedAt": "2025-04-22",
+    "dueAt": "2025-05-06",
+    "returnedAt": "2025-04-29",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00272",
+    "bookId": "BK054",
+    "memberId": "MB0020",
+    "issuedAt": "2025-05-12",
+    "dueAt": "2025-05-26",
+    "returnedAt": "2025-05-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00273",
+    "bookId": "BK074",
+    "memberId": "MB0119",
+    "issuedAt": "2025-04-20",
+    "dueAt": "2025-05-04",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00274",
+    "bookId": "BK051",
+    "memberId": "MB0002",
+    "issuedAt": "2025-06-01",
+    "dueAt": "2025-06-15",
+    "returnedAt": "2025-06-09",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00275",
+    "bookId": "BK057",
+    "memberId": "MB0094",
+    "issuedAt": "2025-12-06",
+    "dueAt": "2025-12-20",
+    "returnedAt": "2025-12-31",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00276",
+    "bookId": "BK006",
+    "memberId": "MB0020",
+    "issuedAt": "2025-03-30",
+    "dueAt": "2025-04-13",
+    "returnedAt": "2025-04-07",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00277",
+    "bookId": "BK068",
+    "memberId": "MB0029",
+    "issuedAt": "2025-11-16",
+    "dueAt": "2025-11-30",
+    "returnedAt": "2025-11-21",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00278",
+    "bookId": "BK003",
+    "memberId": "MB0003",
+    "issuedAt": "2025-04-20",
+    "dueAt": "2025-05-04",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00279",
+    "bookId": "BK049",
+    "memberId": "MB0009",
+    "issuedAt": "2025-02-18",
+    "dueAt": "2025-03-04",
+    "returnedAt": "2025-02-22",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00280",
+    "bookId": "BK013",
+    "memberId": "MB0098",
+    "issuedAt": "2025-06-24",
+    "dueAt": "2025-07-08",
+    "returnedAt": "2025-07-13",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00281",
+    "bookId": "BK074",
+    "memberId": "MB0129",
+    "issuedAt": "2025-03-27",
+    "dueAt": "2025-04-10",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00282",
+    "bookId": "BK045",
+    "memberId": "MB0105",
+    "issuedAt": "2025-03-30",
+    "dueAt": "2025-04-13",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00283",
+    "bookId": "BK053",
+    "memberId": "MB0117",
+    "issuedAt": "2025-01-30",
+    "dueAt": "2025-02-13",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00284",
+    "bookId": "BK052",
+    "memberId": "MB0104",
+    "issuedAt": "2025-04-30",
+    "dueAt": "2025-05-14",
+    "returnedAt": "2025-05-21",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00285",
+    "bookId": "BK011",
+    "memberId": "MB0131",
+    "issuedAt": "2025-04-18",
+    "dueAt": "2025-05-02",
+    "returnedAt": "2025-05-10",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00286",
+    "bookId": "BK012",
+    "memberId": "MB0021",
+    "issuedAt": "2025-02-20",
+    "dueAt": "2025-03-06",
+    "returnedAt": "2025-02-21",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00287",
+    "bookId": "BK041",
+    "memberId": "MB0024",
+    "issuedAt": "2025-11-30",
+    "dueAt": "2025-12-14",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00288",
+    "bookId": "BK023",
+    "memberId": "MB0143",
+    "issuedAt": "2025-09-23",
+    "dueAt": "2025-10-07",
+    "returnedAt": "2025-10-08",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00289",
+    "bookId": "BK016",
+    "memberId": "MB0043",
+    "issuedAt": "2025-09-08",
+    "dueAt": "2025-09-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00290",
+    "bookId": "BK010",
+    "memberId": "MB0013",
+    "issuedAt": "2025-05-29",
+    "dueAt": "2025-06-12",
+    "returnedAt": "2025-06-20",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00291",
+    "bookId": "BK051",
+    "memberId": "MB0077",
+    "issuedAt": "2025-01-10",
+    "dueAt": "2025-01-24",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00292",
+    "bookId": "BK012",
+    "memberId": "MB0134",
+    "issuedAt": "2025-05-25",
+    "dueAt": "2025-06-08",
+    "returnedAt": "2025-06-03",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00293",
+    "bookId": "BK017",
+    "memberId": "MB0079",
+    "issuedAt": "2025-10-18",
+    "dueAt": "2025-11-01",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00294",
+    "bookId": "BK066",
+    "memberId": "MB0036",
+    "issuedAt": "2025-02-11",
+    "dueAt": "2025-02-25",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00295",
+    "bookId": "BK013",
+    "memberId": "MB0015",
+    "issuedAt": "2025-04-26",
+    "dueAt": "2025-05-10",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00296",
+    "bookId": "BK053",
+    "memberId": "MB0096",
+    "issuedAt": "2025-04-23",
+    "dueAt": "2025-05-07",
+    "returnedAt": "2025-05-13",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00297",
+    "bookId": "BK077",
+    "memberId": "MB0043",
+    "issuedAt": "2025-02-02",
+    "dueAt": "2025-02-16",
+    "returnedAt": "2025-02-19",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00298",
+    "bookId": "BK026",
+    "memberId": "MB0076",
+    "issuedAt": "2025-03-28",
+    "dueAt": "2025-04-11",
+    "returnedAt": "2025-04-21",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00299",
+    "bookId": "BK035",
+    "memberId": "MB0054",
+    "issuedAt": "2025-01-19",
+    "dueAt": "2025-02-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00300",
+    "bookId": "BK036",
+    "memberId": "MB0137",
+    "issuedAt": "2025-04-18",
+    "dueAt": "2025-05-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00301",
+    "bookId": "BK029",
+    "memberId": "MB0012",
+    "issuedAt": "2025-05-14",
+    "dueAt": "2025-05-28",
+    "returnedAt": "2025-06-02",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00302",
+    "bookId": "BK080",
+    "memberId": "MB0014",
+    "issuedAt": "2025-10-30",
+    "dueAt": "2025-11-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00303",
+    "bookId": "BK051",
+    "memberId": "MB0007",
+    "issuedAt": "2025-10-09",
+    "dueAt": "2025-10-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00304",
+    "bookId": "BK005",
+    "memberId": "MB0112",
+    "issuedAt": "2025-07-30",
+    "dueAt": "2025-08-13",
+    "returnedAt": "2025-08-17",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00305",
+    "bookId": "BK001",
+    "memberId": "MB0027",
+    "issuedAt": "2025-06-17",
+    "dueAt": "2025-07-01",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00306",
+    "bookId": "BK062",
+    "memberId": "MB0021",
+    "issuedAt": "2025-02-02",
+    "dueAt": "2025-02-16",
+    "returnedAt": "2025-02-07",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00307",
+    "bookId": "BK067",
+    "memberId": "MB0080",
+    "issuedAt": "2025-07-01",
+    "dueAt": "2025-07-15",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00308",
+    "bookId": "BK061",
+    "memberId": "MB0130",
+    "issuedAt": "2025-11-13",
+    "dueAt": "2025-11-27",
+    "returnedAt": "2025-11-19",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00309",
+    "bookId": "BK041",
+    "memberId": "MB0089",
+    "issuedAt": "2025-04-27",
+    "dueAt": "2025-05-11",
+    "returnedAt": "2025-05-13",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00310",
+    "bookId": "BK044",
+    "memberId": "MB0109",
+    "issuedAt": "2025-07-05",
+    "dueAt": "2025-07-19",
+    "returnedAt": "2025-07-17",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00311",
+    "bookId": "BK019",
+    "memberId": "MB0102",
+    "issuedAt": "2025-04-16",
+    "dueAt": "2025-04-30",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00312",
+    "bookId": "BK034",
+    "memberId": "MB0127",
+    "issuedAt": "2025-05-12",
+    "dueAt": "2025-05-26",
+    "returnedAt": "2025-06-05",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00313",
+    "bookId": "BK057",
+    "memberId": "MB0090",
+    "issuedAt": "2025-07-12",
+    "dueAt": "2025-07-26",
+    "returnedAt": "2025-07-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00314",
+    "bookId": "BK030",
+    "memberId": "MB0115",
+    "issuedAt": "2025-11-04",
+    "dueAt": "2025-11-18",
+    "returnedAt": "2025-11-29",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00315",
+    "bookId": "BK008",
+    "memberId": "MB0073",
+    "issuedAt": "2025-11-22",
+    "dueAt": "2025-12-06",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00316",
+    "bookId": "BK069",
+    "memberId": "MB0104",
+    "issuedAt": "2025-04-08",
+    "dueAt": "2025-04-22",
+    "returnedAt": "2025-04-23",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00317",
+    "bookId": "BK017",
+    "memberId": "MB0033",
+    "issuedAt": "2025-01-22",
+    "dueAt": "2025-02-05",
+    "returnedAt": "2025-02-09",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00318",
+    "bookId": "BK001",
+    "memberId": "MB0150",
+    "issuedAt": "2025-06-29",
+    "dueAt": "2025-07-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00319",
+    "bookId": "BK003",
+    "memberId": "MB0147",
+    "issuedAt": "2025-01-22",
+    "dueAt": "2025-02-05",
+    "returnedAt": "2025-01-27",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00320",
+    "bookId": "BK007",
+    "memberId": "MB0126",
+    "issuedAt": "2025-05-31",
+    "dueAt": "2025-06-14",
+    "returnedAt": "2025-06-09",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00321",
+    "bookId": "BK034",
+    "memberId": "MB0057",
+    "issuedAt": "2025-07-16",
+    "dueAt": "2025-07-30",
+    "returnedAt": "2025-07-27",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00322",
+    "bookId": "BK042",
+    "memberId": "MB0096",
+    "issuedAt": "2025-09-23",
+    "dueAt": "2025-10-07",
+    "returnedAt": "2025-10-17",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00323",
+    "bookId": "BK062",
+    "memberId": "MB0033",
+    "issuedAt": "2025-07-22",
+    "dueAt": "2025-08-05",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00324",
+    "bookId": "BK078",
+    "memberId": "MB0133",
+    "issuedAt": "2025-10-13",
+    "dueAt": "2025-10-27",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00325",
+    "bookId": "BK046",
+    "memberId": "MB0034",
+    "issuedAt": "2025-04-06",
+    "dueAt": "2025-04-20",
+    "returnedAt": "2025-04-07",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00326",
+    "bookId": "BK007",
+    "memberId": "MB0033",
+    "issuedAt": "2025-12-12",
+    "dueAt": "2025-12-26",
+    "returnedAt": "2026-01-01",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00327",
+    "bookId": "BK059",
+    "memberId": "MB0128",
+    "issuedAt": "2025-06-05",
+    "dueAt": "2025-06-19",
+    "returnedAt": "2025-06-23",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00328",
+    "bookId": "BK017",
+    "memberId": "MB0127",
+    "issuedAt": "2025-03-22",
+    "dueAt": "2025-04-05",
+    "returnedAt": "2025-03-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00329",
+    "bookId": "BK071",
+    "memberId": "MB0120",
+    "issuedAt": "2025-05-05",
+    "dueAt": "2025-05-19",
+    "returnedAt": "2025-05-13",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00330",
+    "bookId": "BK071",
+    "memberId": "MB0093",
+    "issuedAt": "2025-09-18",
+    "dueAt": "2025-10-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00331",
+    "bookId": "BK063",
+    "memberId": "MB0121",
+    "issuedAt": "2025-04-29",
+    "dueAt": "2025-05-13",
+    "returnedAt": "2025-05-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00332",
+    "bookId": "BK030",
+    "memberId": "MB0096",
+    "issuedAt": "2025-10-25",
+    "dueAt": "2025-11-08",
+    "returnedAt": "2025-11-09",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00333",
+    "bookId": "BK043",
+    "memberId": "MB0150",
+    "issuedAt": "2025-10-02",
+    "dueAt": "2025-10-16",
+    "returnedAt": "2025-10-12",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00334",
+    "bookId": "BK008",
+    "memberId": "MB0076",
+    "issuedAt": "2025-02-12",
+    "dueAt": "2025-02-26",
+    "returnedAt": "2025-02-26",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00335",
+    "bookId": "BK046",
+    "memberId": "MB0069",
+    "issuedAt": "2025-09-04",
+    "dueAt": "2025-09-18",
+    "returnedAt": "2025-09-13",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00336",
+    "bookId": "BK001",
+    "memberId": "MB0146",
+    "issuedAt": "2025-02-04",
+    "dueAt": "2025-02-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00337",
+    "bookId": "BK073",
+    "memberId": "MB0134",
+    "issuedAt": "2025-07-15",
+    "dueAt": "2025-07-29",
+    "returnedAt": "2025-08-03",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00338",
+    "bookId": "BK005",
+    "memberId": "MB0135",
+    "issuedAt": "2025-04-19",
+    "dueAt": "2025-05-03",
+    "returnedAt": "2025-05-05",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00339",
+    "bookId": "BK030",
+    "memberId": "MB0028",
+    "issuedAt": "2025-05-09",
+    "dueAt": "2025-05-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00340",
+    "bookId": "BK040",
+    "memberId": "MB0110",
+    "issuedAt": "2025-06-09",
+    "dueAt": "2025-06-23",
+    "returnedAt": "2025-06-27",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00341",
+    "bookId": "BK066",
+    "memberId": "MB0136",
+    "issuedAt": "2025-07-03",
+    "dueAt": "2025-07-17",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00342",
+    "bookId": "BK058",
+    "memberId": "MB0094",
+    "issuedAt": "2025-07-21",
+    "dueAt": "2025-08-04",
+    "returnedAt": "2025-08-11",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00343",
+    "bookId": "BK056",
+    "memberId": "MB0142",
+    "issuedAt": "2025-12-10",
+    "dueAt": "2025-12-24",
+    "returnedAt": "2025-12-11",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00344",
+    "bookId": "BK041",
+    "memberId": "MB0038",
+    "issuedAt": "2025-10-10",
+    "dueAt": "2025-10-24",
+    "returnedAt": "2025-10-15",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00345",
+    "bookId": "BK024",
+    "memberId": "MB0030",
+    "issuedAt": "2025-10-16",
+    "dueAt": "2025-10-30",
+    "returnedAt": "2025-10-17",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00346",
+    "bookId": "BK042",
+    "memberId": "MB0054",
+    "issuedAt": "2025-11-20",
+    "dueAt": "2025-12-04",
+    "returnedAt": "2025-12-05",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00347",
+    "bookId": "BK021",
+    "memberId": "MB0136",
+    "issuedAt": "2025-03-03",
+    "dueAt": "2025-03-17",
+    "returnedAt": "2025-03-05",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00348",
+    "bookId": "BK001",
+    "memberId": "MB0054",
+    "issuedAt": "2025-10-29",
+    "dueAt": "2025-11-12",
+    "returnedAt": "2025-11-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00349",
+    "bookId": "BK013",
+    "memberId": "MB0019",
+    "issuedAt": "2025-07-30",
+    "dueAt": "2025-08-13",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00350",
+    "bookId": "BK016",
+    "memberId": "MB0024",
+    "issuedAt": "2025-03-19",
+    "dueAt": "2025-04-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00351",
+    "bookId": "BK030",
+    "memberId": "MB0135",
+    "issuedAt": "2025-02-21",
+    "dueAt": "2025-03-07",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00352",
+    "bookId": "BK080",
+    "memberId": "MB0028",
+    "issuedAt": "2025-05-02",
+    "dueAt": "2025-05-16",
+    "returnedAt": "2025-05-05",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00353",
+    "bookId": "BK060",
+    "memberId": "MB0102",
+    "issuedAt": "2025-09-19",
+    "dueAt": "2025-10-03",
+    "returnedAt": "2025-09-28",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00354",
+    "bookId": "BK062",
+    "memberId": "MB0054",
+    "issuedAt": "2025-11-26",
+    "dueAt": "2025-12-10",
+    "returnedAt": "2025-12-15",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00355",
+    "bookId": "BK024",
+    "memberId": "MB0096",
+    "issuedAt": "2025-04-22",
+    "dueAt": "2025-05-06",
+    "returnedAt": "2025-05-06",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00356",
+    "bookId": "BK010",
+    "memberId": "MB0084",
+    "issuedAt": "2025-05-06",
+    "dueAt": "2025-05-20",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00357",
+    "bookId": "BK039",
+    "memberId": "MB0039",
+    "issuedAt": "2025-02-19",
+    "dueAt": "2025-03-05",
+    "returnedAt": "2025-03-09",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00358",
+    "bookId": "BK017",
+    "memberId": "MB0047",
+    "issuedAt": "2025-06-29",
+    "dueAt": "2025-07-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00359",
+    "bookId": "BK030",
+    "memberId": "MB0011",
+    "issuedAt": "2025-05-09",
+    "dueAt": "2025-05-23",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00360",
+    "bookId": "BK076",
+    "memberId": "MB0025",
+    "issuedAt": "2025-02-04",
+    "dueAt": "2025-02-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00361",
+    "bookId": "BK017",
+    "memberId": "MB0080",
+    "issuedAt": "2025-05-12",
+    "dueAt": "2025-05-26",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00362",
+    "bookId": "BK062",
+    "memberId": "MB0085",
+    "issuedAt": "2025-03-28",
+    "dueAt": "2025-04-11",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00363",
+    "bookId": "BK032",
+    "memberId": "MB0038",
+    "issuedAt": "2025-12-09",
+    "dueAt": "2025-12-23",
+    "returnedAt": "2025-12-15",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00364",
+    "bookId": "BK077",
+    "memberId": "MB0114",
+    "issuedAt": "2025-06-04",
+    "dueAt": "2025-06-18",
+    "returnedAt": "2025-06-26",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00365",
+    "bookId": "BK025",
+    "memberId": "MB0123",
+    "issuedAt": "2025-05-17",
+    "dueAt": "2025-05-31",
+    "returnedAt": "2025-06-10",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00366",
+    "bookId": "BK001",
+    "memberId": "MB0094",
+    "issuedAt": "2025-05-11",
+    "dueAt": "2025-05-25",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00367",
+    "bookId": "BK076",
+    "memberId": "MB0079",
+    "issuedAt": "2025-01-14",
+    "dueAt": "2025-01-28",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00368",
+    "bookId": "BK078",
+    "memberId": "MB0092",
+    "issuedAt": "2025-03-16",
+    "dueAt": "2025-03-30",
+    "returnedAt": "2025-03-25",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00369",
+    "bookId": "BK019",
+    "memberId": "MB0081",
+    "issuedAt": "2025-10-30",
+    "dueAt": "2025-11-13",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00370",
+    "bookId": "BK050",
+    "memberId": "MB0027",
+    "issuedAt": "2025-02-19",
+    "dueAt": "2025-03-05",
+    "returnedAt": "2025-03-09",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00371",
+    "bookId": "BK077",
+    "memberId": "MB0106",
+    "issuedAt": "2025-08-06",
+    "dueAt": "2025-08-20",
+    "returnedAt": "2025-08-07",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00372",
+    "bookId": "BK032",
+    "memberId": "MB0069",
+    "issuedAt": "2025-02-24",
+    "dueAt": "2025-03-10",
+    "returnedAt": "2025-02-27",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00373",
+    "bookId": "BK022",
+    "memberId": "MB0028",
+    "issuedAt": "2025-09-18",
+    "dueAt": "2025-10-02",
+    "returnedAt": "2025-09-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00374",
+    "bookId": "BK016",
+    "memberId": "MB0093",
+    "issuedAt": "2025-03-06",
+    "dueAt": "2025-03-20",
+    "returnedAt": "2025-03-30",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00375",
+    "bookId": "BK006",
+    "memberId": "MB0041",
+    "issuedAt": "2025-07-23",
+    "dueAt": "2025-08-06",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00376",
+    "bookId": "BK014",
+    "memberId": "MB0090",
+    "issuedAt": "2025-07-31",
+    "dueAt": "2025-08-14",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00377",
+    "bookId": "BK077",
+    "memberId": "MB0057",
+    "issuedAt": "2025-08-08",
+    "dueAt": "2025-08-22",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00378",
+    "bookId": "BK003",
+    "memberId": "MB0090",
+    "issuedAt": "2025-05-17",
+    "dueAt": "2025-05-31",
+    "returnedAt": "2025-05-30",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00379",
+    "bookId": "BK005",
+    "memberId": "MB0032",
+    "issuedAt": "2025-02-11",
+    "dueAt": "2025-02-25",
+    "returnedAt": "2025-03-03",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00380",
+    "bookId": "BK047",
+    "memberId": "MB0083",
+    "issuedAt": "2025-06-10",
+    "dueAt": "2025-06-24",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00381",
+    "bookId": "BK022",
+    "memberId": "MB0056",
+    "issuedAt": "2025-04-22",
+    "dueAt": "2025-05-06",
+    "returnedAt": "2025-05-17",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00382",
+    "bookId": "BK026",
+    "memberId": "MB0050",
+    "issuedAt": "2025-03-27",
+    "dueAt": "2025-04-10",
+    "returnedAt": "2025-04-04",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00383",
+    "bookId": "BK033",
+    "memberId": "MB0020",
+    "issuedAt": "2025-08-08",
+    "dueAt": "2025-08-22",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00384",
+    "bookId": "BK071",
+    "memberId": "MB0116",
+    "issuedAt": "2025-04-18",
+    "dueAt": "2025-05-02",
+    "returnedAt": "2025-05-04",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00385",
+    "bookId": "BK030",
+    "memberId": "MB0145",
+    "issuedAt": "2025-10-01",
+    "dueAt": "2025-10-15",
+    "returnedAt": "2025-10-13",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00386",
+    "bookId": "BK020",
+    "memberId": "MB0086",
+    "issuedAt": "2025-08-14",
+    "dueAt": "2025-08-28",
+    "returnedAt": "2025-08-19",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00387",
+    "bookId": "BK058",
+    "memberId": "MB0073",
+    "issuedAt": "2025-08-06",
+    "dueAt": "2025-08-20",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00388",
+    "bookId": "BK020",
+    "memberId": "MB0013",
+    "issuedAt": "2025-11-07",
+    "dueAt": "2025-11-21",
+    "returnedAt": "2025-12-01",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00389",
+    "bookId": "BK029",
+    "memberId": "MB0007",
+    "issuedAt": "2025-07-03",
+    "dueAt": "2025-07-17",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00390",
+    "bookId": "BK034",
+    "memberId": "MB0099",
+    "issuedAt": "2025-01-26",
+    "dueAt": "2025-02-09",
+    "returnedAt": "2025-01-31",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00391",
+    "bookId": "BK037",
+    "memberId": "MB0097",
+    "issuedAt": "2025-09-29",
+    "dueAt": "2025-10-13",
+    "returnedAt": "2025-10-02",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00392",
+    "bookId": "BK080",
+    "memberId": "MB0102",
+    "issuedAt": "2025-11-20",
+    "dueAt": "2025-12-04",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00393",
+    "bookId": "BK007",
+    "memberId": "MB0106",
+    "issuedAt": "2025-01-01",
+    "dueAt": "2025-01-15",
+    "returnedAt": "2025-01-09",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00394",
+    "bookId": "BK002",
+    "memberId": "MB0029",
+    "issuedAt": "2025-08-13",
+    "dueAt": "2025-08-27",
+    "returnedAt": "2025-08-31",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00395",
+    "bookId": "BK055",
+    "memberId": "MB0019",
+    "issuedAt": "2025-09-20",
+    "dueAt": "2025-10-04",
+    "returnedAt": "2025-10-14",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00396",
+    "bookId": "BK012",
+    "memberId": "MB0078",
+    "issuedAt": "2025-11-13",
+    "dueAt": "2025-11-27",
+    "returnedAt": "2025-12-01",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00397",
+    "bookId": "BK010",
+    "memberId": "MB0144",
+    "issuedAt": "2025-07-14",
+    "dueAt": "2025-07-28",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00398",
+    "bookId": "BK033",
+    "memberId": "MB0007",
+    "issuedAt": "2025-07-17",
+    "dueAt": "2025-07-31",
+    "returnedAt": "2025-07-26",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00399",
+    "bookId": "BK011",
+    "memberId": "MB0086",
+    "issuedAt": "2025-05-12",
+    "dueAt": "2025-05-26",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00400",
+    "bookId": "BK017",
+    "memberId": "MB0032",
+    "issuedAt": "2025-02-14",
+    "dueAt": "2025-02-28",
+    "returnedAt": "2025-02-23",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00401",
+    "bookId": "BK048",
+    "memberId": "MB0145",
+    "issuedAt": "2025-01-22",
+    "dueAt": "2025-02-05",
+    "returnedAt": "2025-02-07",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00402",
+    "bookId": "BK073",
+    "memberId": "MB0055",
+    "issuedAt": "2025-12-09",
+    "dueAt": "2025-12-23",
+    "returnedAt": "2025-12-13",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00403",
+    "bookId": "BK016",
+    "memberId": "MB0041",
+    "issuedAt": "2025-03-25",
+    "dueAt": "2025-04-08",
+    "returnedAt": "2025-04-19",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00404",
+    "bookId": "BK058",
+    "memberId": "MB0077",
+    "issuedAt": "2025-06-10",
+    "dueAt": "2025-06-24",
+    "returnedAt": "2025-07-01",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00405",
+    "bookId": "BK024",
+    "memberId": "MB0065",
+    "issuedAt": "2025-08-01",
+    "dueAt": "2025-08-15",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00406",
+    "bookId": "BK047",
+    "memberId": "MB0111",
+    "issuedAt": "2025-10-12",
+    "dueAt": "2025-10-26",
+    "returnedAt": "2025-10-19",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00407",
+    "bookId": "BK076",
+    "memberId": "MB0064",
+    "issuedAt": "2025-06-01",
+    "dueAt": "2025-06-15",
+    "returnedAt": "2025-06-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00408",
+    "bookId": "BK042",
+    "memberId": "MB0038",
+    "issuedAt": "2025-06-07",
+    "dueAt": "2025-06-21",
+    "returnedAt": "2025-06-22",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00409",
+    "bookId": "BK035",
+    "memberId": "MB0045",
+    "issuedAt": "2025-12-14",
+    "dueAt": "2025-12-28",
+    "returnedAt": "2026-01-06",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00410",
+    "bookId": "BK001",
+    "memberId": "MB0075",
+    "issuedAt": "2025-05-22",
+    "dueAt": "2025-06-05",
+    "returnedAt": "2025-06-07",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00411",
+    "bookId": "BK038",
+    "memberId": "MB0007",
+    "issuedAt": "2025-04-28",
+    "dueAt": "2025-05-12",
+    "returnedAt": "2025-05-03",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00412",
+    "bookId": "BK060",
+    "memberId": "MB0029",
+    "issuedAt": "2025-09-25",
+    "dueAt": "2025-10-09",
+    "returnedAt": "2025-10-05",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00413",
+    "bookId": "BK013",
+    "memberId": "MB0021",
+    "issuedAt": "2025-10-02",
+    "dueAt": "2025-10-16",
+    "returnedAt": "2025-10-14",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00414",
+    "bookId": "BK053",
+    "memberId": "MB0050",
+    "issuedAt": "2025-09-28",
+    "dueAt": "2025-10-12",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00415",
+    "bookId": "BK062",
+    "memberId": "MB0080",
+    "issuedAt": "2025-08-28",
+    "dueAt": "2025-09-11",
+    "returnedAt": "2025-09-12",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00416",
+    "bookId": "BK011",
+    "memberId": "MB0013",
+    "issuedAt": "2025-02-18",
+    "dueAt": "2025-03-04",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00417",
+    "bookId": "BK010",
+    "memberId": "MB0083",
+    "issuedAt": "2025-07-15",
+    "dueAt": "2025-07-29",
+    "returnedAt": "2025-07-30",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00418",
+    "bookId": "BK065",
+    "memberId": "MB0035",
+    "issuedAt": "2025-04-04",
+    "dueAt": "2025-04-18",
+    "returnedAt": "2025-04-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00419",
+    "bookId": "BK068",
+    "memberId": "MB0119",
+    "issuedAt": "2025-02-20",
+    "dueAt": "2025-03-06",
+    "returnedAt": "2025-03-02",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00420",
+    "bookId": "BK068",
+    "memberId": "MB0025",
+    "issuedAt": "2025-05-11",
+    "dueAt": "2025-05-25",
+    "returnedAt": "2025-05-18",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00421",
+    "bookId": "BK063",
+    "memberId": "MB0127",
+    "issuedAt": "2025-04-15",
+    "dueAt": "2025-04-29",
+    "returnedAt": "2025-04-25",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00422",
+    "bookId": "BK054",
+    "memberId": "MB0120",
+    "issuedAt": "2025-11-30",
+    "dueAt": "2025-12-14",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00423",
+    "bookId": "BK060",
+    "memberId": "MB0084",
+    "issuedAt": "2025-01-23",
+    "dueAt": "2025-02-06",
+    "returnedAt": "2025-02-03",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00424",
+    "bookId": "BK041",
+    "memberId": "MB0096",
+    "issuedAt": "2025-05-08",
+    "dueAt": "2025-05-22",
+    "returnedAt": "2025-05-30",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00425",
+    "bookId": "BK064",
+    "memberId": "MB0036",
+    "issuedAt": "2025-08-29",
+    "dueAt": "2025-09-12",
+    "returnedAt": "2025-09-02",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00426",
+    "bookId": "BK014",
+    "memberId": "MB0107",
+    "issuedAt": "2025-12-13",
+    "dueAt": "2025-12-27",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00427",
+    "bookId": "BK059",
+    "memberId": "MB0097",
+    "issuedAt": "2025-07-16",
+    "dueAt": "2025-07-30",
+    "returnedAt": "2025-08-10",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00428",
+    "bookId": "BK044",
+    "memberId": "MB0066",
+    "issuedAt": "2025-01-15",
+    "dueAt": "2025-01-29",
+    "returnedAt": "2025-01-30",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00429",
+    "bookId": "BK033",
+    "memberId": "MB0089",
+    "issuedAt": "2025-04-23",
+    "dueAt": "2025-05-07",
+    "returnedAt": "2025-04-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00430",
+    "bookId": "BK067",
+    "memberId": "MB0081",
+    "issuedAt": "2025-10-05",
+    "dueAt": "2025-10-19",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00431",
+    "bookId": "BK043",
+    "memberId": "MB0094",
+    "issuedAt": "2025-02-22",
+    "dueAt": "2025-03-08",
+    "returnedAt": "2025-03-18",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00432",
+    "bookId": "BK060",
+    "memberId": "MB0051",
+    "issuedAt": "2025-04-18",
+    "dueAt": "2025-05-02",
+    "returnedAt": "2025-05-04",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00433",
+    "bookId": "BK002",
+    "memberId": "MB0135",
+    "issuedAt": "2025-08-29",
+    "dueAt": "2025-09-12",
+    "returnedAt": "2025-09-11",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00434",
+    "bookId": "BK059",
+    "memberId": "MB0032",
+    "issuedAt": "2025-07-02",
+    "dueAt": "2025-07-16",
+    "returnedAt": "2025-07-03",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00435",
+    "bookId": "BK030",
+    "memberId": "MB0125",
+    "issuedAt": "2025-07-02",
+    "dueAt": "2025-07-16",
+    "returnedAt": "2025-07-26",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00436",
+    "bookId": "BK048",
+    "memberId": "MB0065",
+    "issuedAt": "2025-07-23",
+    "dueAt": "2025-08-06",
+    "returnedAt": "2025-08-01",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00437",
+    "bookId": "BK057",
+    "memberId": "MB0044",
+    "issuedAt": "2025-05-29",
+    "dueAt": "2025-06-12",
+    "returnedAt": "2025-06-15",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00438",
+    "bookId": "BK076",
+    "memberId": "MB0127",
+    "issuedAt": "2025-04-18",
+    "dueAt": "2025-05-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00439",
+    "bookId": "BK058",
+    "memberId": "MB0118",
+    "issuedAt": "2025-06-10",
+    "dueAt": "2025-06-24",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00440",
+    "bookId": "BK073",
+    "memberId": "MB0116",
+    "issuedAt": "2025-08-20",
+    "dueAt": "2025-09-03",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00441",
+    "bookId": "BK024",
+    "memberId": "MB0028",
+    "issuedAt": "2025-10-27",
+    "dueAt": "2025-11-10",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00442",
+    "bookId": "BK013",
+    "memberId": "MB0061",
+    "issuedAt": "2025-01-25",
+    "dueAt": "2025-02-08",
+    "returnedAt": "2025-01-31",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00443",
+    "bookId": "BK026",
+    "memberId": "MB0036",
+    "issuedAt": "2025-06-21",
+    "dueAt": "2025-07-05",
+    "returnedAt": "2025-07-15",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00444",
+    "bookId": "BK020",
+    "memberId": "MB0051",
+    "issuedAt": "2025-07-23",
+    "dueAt": "2025-08-06",
+    "returnedAt": "2025-07-26",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00445",
+    "bookId": "BK017",
+    "memberId": "MB0082",
+    "issuedAt": "2025-01-31",
+    "dueAt": "2025-02-14",
+    "returnedAt": "2025-02-18",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00446",
+    "bookId": "BK039",
+    "memberId": "MB0045",
+    "issuedAt": "2025-10-25",
+    "dueAt": "2025-11-08",
+    "returnedAt": "2025-10-30",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00447",
+    "bookId": "BK047",
+    "memberId": "MB0078",
+    "issuedAt": "2025-11-26",
+    "dueAt": "2025-12-10",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00448",
+    "bookId": "BK002",
+    "memberId": "MB0035",
+    "issuedAt": "2025-09-20",
+    "dueAt": "2025-10-04",
+    "returnedAt": "2025-09-22",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00449",
+    "bookId": "BK024",
+    "memberId": "MB0041",
+    "issuedAt": "2025-05-22",
+    "dueAt": "2025-06-05",
+    "returnedAt": "2025-06-08",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00450",
+    "bookId": "BK006",
+    "memberId": "MB0095",
+    "issuedAt": "2025-10-05",
+    "dueAt": "2025-10-19",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00451",
+    "bookId": "BK061",
+    "memberId": "MB0050",
+    "issuedAt": "2025-07-16",
+    "dueAt": "2025-07-30",
+    "returnedAt": "2025-07-31",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00452",
+    "bookId": "BK046",
+    "memberId": "MB0144",
+    "issuedAt": "2025-09-21",
+    "dueAt": "2025-10-05",
+    "returnedAt": "2025-09-24",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00453",
+    "bookId": "BK067",
+    "memberId": "MB0132",
+    "issuedAt": "2025-11-12",
+    "dueAt": "2025-11-26",
+    "returnedAt": "2025-11-24",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00454",
+    "bookId": "BK025",
+    "memberId": "MB0014",
+    "issuedAt": "2025-02-04",
+    "dueAt": "2025-02-18",
+    "returnedAt": "2025-02-07",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00455",
+    "bookId": "BK059",
+    "memberId": "MB0006",
+    "issuedAt": "2025-07-21",
+    "dueAt": "2025-08-04",
+    "returnedAt": "2025-08-11",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00456",
+    "bookId": "BK007",
+    "memberId": "MB0027",
+    "issuedAt": "2025-12-04",
+    "dueAt": "2025-12-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00457",
+    "bookId": "BK063",
+    "memberId": "MB0098",
+    "issuedAt": "2025-04-13",
+    "dueAt": "2025-04-27",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00458",
+    "bookId": "BK076",
+    "memberId": "MB0083",
+    "issuedAt": "2025-01-29",
+    "dueAt": "2025-02-12",
+    "returnedAt": "2025-02-22",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00459",
+    "bookId": "BK029",
+    "memberId": "MB0045",
+    "issuedAt": "2025-04-24",
+    "dueAt": "2025-05-08",
+    "returnedAt": "2025-05-19",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00460",
+    "bookId": "BK068",
+    "memberId": "MB0128",
+    "issuedAt": "2025-02-13",
+    "dueAt": "2025-02-27",
+    "returnedAt": "2025-03-10",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00461",
+    "bookId": "BK021",
+    "memberId": "MB0030",
+    "issuedAt": "2025-08-02",
+    "dueAt": "2025-08-16",
+    "returnedAt": "2025-08-13",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00462",
+    "bookId": "BK051",
+    "memberId": "MB0047",
+    "issuedAt": "2025-08-19",
+    "dueAt": "2025-09-02",
+    "returnedAt": "2025-08-29",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00463",
+    "bookId": "BK075",
+    "memberId": "MB0009",
+    "issuedAt": "2025-04-06",
+    "dueAt": "2025-04-20",
+    "returnedAt": "2025-04-10",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00464",
+    "bookId": "BK049",
+    "memberId": "MB0133",
+    "issuedAt": "2025-04-15",
+    "dueAt": "2025-04-29",
+    "returnedAt": "2025-04-24",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00465",
+    "bookId": "BK056",
+    "memberId": "MB0026",
+    "issuedAt": "2025-10-04",
+    "dueAt": "2025-10-18",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00466",
+    "bookId": "BK046",
+    "memberId": "MB0084",
+    "issuedAt": "2025-08-25",
+    "dueAt": "2025-09-08",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00467",
+    "bookId": "BK079",
+    "memberId": "MB0061",
+    "issuedAt": "2025-01-13",
+    "dueAt": "2025-01-27",
+    "returnedAt": "2025-01-26",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00468",
+    "bookId": "BK021",
+    "memberId": "MB0123",
+    "issuedAt": "2025-04-08",
+    "dueAt": "2025-04-22",
+    "returnedAt": "2025-04-30",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00469",
+    "bookId": "BK068",
+    "memberId": "MB0145",
+    "issuedAt": "2025-04-22",
+    "dueAt": "2025-05-06",
+    "returnedAt": "2025-04-30",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00470",
+    "bookId": "BK040",
+    "memberId": "MB0021",
+    "issuedAt": "2025-03-26",
+    "dueAt": "2025-04-09",
+    "returnedAt": "2025-03-30",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00471",
+    "bookId": "BK032",
+    "memberId": "MB0133",
+    "issuedAt": "2025-05-29",
+    "dueAt": "2025-06-12",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00472",
+    "bookId": "BK074",
+    "memberId": "MB0064",
+    "issuedAt": "2025-03-09",
+    "dueAt": "2025-03-23",
+    "returnedAt": "2025-03-10",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00473",
+    "bookId": "BK032",
+    "memberId": "MB0143",
+    "issuedAt": "2025-08-05",
+    "dueAt": "2025-08-19",
+    "returnedAt": "2025-08-29",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00474",
+    "bookId": "BK069",
+    "memberId": "MB0059",
+    "issuedAt": "2025-01-18",
+    "dueAt": "2025-02-01",
+    "returnedAt": "2025-01-26",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00475",
+    "bookId": "BK050",
+    "memberId": "MB0005",
+    "issuedAt": "2025-02-14",
+    "dueAt": "2025-02-28",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00476",
+    "bookId": "BK068",
+    "memberId": "MB0099",
+    "issuedAt": "2025-11-28",
+    "dueAt": "2025-12-12",
+    "returnedAt": "2025-12-13",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00477",
+    "bookId": "BK052",
+    "memberId": "MB0049",
+    "issuedAt": "2025-06-26",
+    "dueAt": "2025-07-10",
+    "returnedAt": "2025-07-20",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00478",
+    "bookId": "BK057",
+    "memberId": "MB0118",
+    "issuedAt": "2025-10-20",
+    "dueAt": "2025-11-03",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00479",
+    "bookId": "BK014",
+    "memberId": "MB0147",
+    "issuedAt": "2025-12-15",
+    "dueAt": "2025-12-29",
+    "returnedAt": "2026-01-07",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00480",
+    "bookId": "BK075",
+    "memberId": "MB0056",
+    "issuedAt": "2025-03-25",
+    "dueAt": "2025-04-08",
+    "returnedAt": "2025-04-09",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00481",
+    "bookId": "BK010",
+    "memberId": "MB0030",
+    "issuedAt": "2025-10-18",
+    "dueAt": "2025-11-01",
+    "returnedAt": "2025-10-31",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00482",
+    "bookId": "BK061",
+    "memberId": "MB0070",
+    "issuedAt": "2025-02-27",
+    "dueAt": "2025-03-13",
+    "returnedAt": "2025-03-23",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00483",
+    "bookId": "BK042",
+    "memberId": "MB0144",
+    "issuedAt": "2025-05-07",
+    "dueAt": "2025-05-21",
+    "returnedAt": "2025-05-13",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00484",
+    "bookId": "BK002",
+    "memberId": "MB0010",
+    "issuedAt": "2025-04-14",
+    "dueAt": "2025-04-28",
+    "returnedAt": "2025-04-22",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00485",
+    "bookId": "BK061",
+    "memberId": "MB0064",
+    "issuedAt": "2025-01-08",
+    "dueAt": "2025-01-22",
+    "returnedAt": "2025-02-01",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00486",
+    "bookId": "BK041",
+    "memberId": "MB0107",
+    "issuedAt": "2025-03-17",
+    "dueAt": "2025-03-31",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00487",
+    "bookId": "BK029",
+    "memberId": "MB0121",
+    "issuedAt": "2025-08-11",
+    "dueAt": "2025-08-25",
+    "returnedAt": "2025-08-24",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00488",
+    "bookId": "BK053",
+    "memberId": "MB0005",
+    "issuedAt": "2025-12-10",
+    "dueAt": "2025-12-24",
+    "returnedAt": "2025-12-24",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00489",
+    "bookId": "BK054",
+    "memberId": "MB0148",
+    "issuedAt": "2025-06-18",
+    "dueAt": "2025-07-02",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00490",
+    "bookId": "BK010",
+    "memberId": "MB0078",
+    "issuedAt": "2025-11-22",
+    "dueAt": "2025-12-06",
+    "returnedAt": "2025-12-17",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00491",
+    "bookId": "BK025",
+    "memberId": "MB0046",
+    "issuedAt": "2025-05-06",
+    "dueAt": "2025-05-20",
+    "returnedAt": null,
+    "status": "Issued",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00492",
+    "bookId": "BK067",
+    "memberId": "MB0011",
+    "issuedAt": "2025-08-23",
+    "dueAt": "2025-09-06",
+    "returnedAt": "2025-09-08",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00493",
+    "bookId": "BK077",
+    "memberId": "MB0010",
+    "issuedAt": "2025-10-17",
+    "dueAt": "2025-10-31",
+    "returnedAt": "2025-10-22",
+    "status": "Returned",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00494",
+    "bookId": "BK053",
+    "memberId": "MB0029",
+    "issuedAt": "2025-08-01",
+    "dueAt": "2025-08-15",
+    "returnedAt": "2025-08-09",
+    "status": "Returned",
+    "fineAmount": 0
+  },
+  {
+    "loanId": "LN00495",
+    "bookId": "BK063",
+    "memberId": "MB0125",
+    "issuedAt": "2025-01-17",
+    "dueAt": "2025-01-31",
+    "returnedAt": "2025-02-08",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00496",
+    "bookId": "BK018",
+    "memberId": "MB0032",
+    "issuedAt": "2025-07-01",
+    "dueAt": "2025-07-15",
+    "returnedAt": "2025-07-16",
+    "status": "Returned",
+    "fineAmount": 30
+  },
+  {
+    "loanId": "LN00497",
+    "bookId": "BK052",
+    "memberId": "MB0123",
+    "issuedAt": "2025-04-30",
+    "dueAt": "2025-05-14",
+    "returnedAt": "2025-05-02",
+    "status": "Returned",
+    "fineAmount": 10
+  },
+  {
+    "loanId": "LN00498",
+    "bookId": "BK070",
+    "memberId": "MB0086",
+    "issuedAt": "2025-12-15",
+    "dueAt": "2025-12-29",
+    "returnedAt": "2025-12-25",
+    "status": "Returned",
+    "fineAmount": 50
+  },
+  {
+    "loanId": "LN00499",
+    "bookId": "BK010",
+    "memberId": "MB0111",
+    "issuedAt": "2025-09-05",
+    "dueAt": "2025-09-19",
+    "returnedAt": null,
+    "status": "Overdue",
+    "fineAmount": 20
+  },
+  {
+    "loanId": "LN00500",
+    "bookId": "BK043",
+    "memberId": "MB0082",
+    "issuedAt": "2025-08-06",
+    "dueAt": "2025-08-20",
+    "returnedAt": "2025-08-08",
+    "status": "Returned",
+    "fineAmount": 10
+  }
+]

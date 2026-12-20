@@ -1,0 +1,27 @@
+[
+  {
+    "branchId": "BR01",
+    "branchName": "Central Library",
+    "city": "New Delhi"
+  },
+  {
+    "branchId": "BR02",
+    "branchName": "North Campus Library",
+    "city": "Delhi"
+  },
+  {
+    "branchId": "BR03",
+    "branchName": "South Campus Library",
+    "city": "Delhi"
+  },
+  {
+    "branchId": "BR04",
+    "branchName": "Gurugram Learning Centre",
+    "city": "Gurugram"
+  },
+  {
+    "branchId": "BR05",
+    "branchName": "Noida Knowledge Hub",
+    "city": "Noida"
+  }
+]

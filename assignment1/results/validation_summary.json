@@ -1,0 +1,13 @@
+{
+  "branches": 5,
+  "books": 80,
+  "members": 150,
+  "loans": 500,
+  "rawLoanRows": 502,
+  "duplicateRowsRemoved": 2,
+  "loanStatusCounts": {
+    "Returned": 329,
+    "Issued": 108,
+    "Overdue": 63
+  }
+}

@@ -1,0 +1,722 @@
+[
+  {
+    "bookId": "BK001",
+    "title": "The Modern Manager - Vol. 1",
+    "author": "Author 01",
+    "category": "Business",
+    "publicationYear": 2014,
+    "branchId": "BR01",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK002",
+    "title": "Business Strategy - Vol. 2",
+    "author": "Author 02",
+    "category": "Technology",
+    "publicationYear": 2021,
+    "branchId": "BR02",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK003",
+    "title": "Database Systems - Vol. 3",
+    "author": "Author 03",
+    "category": "Fiction",
+    "publicationYear": 2017,
+    "branchId": "BR03",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK004",
+    "title": "Financial Thinking - Vol. 4",
+    "author": "Author 04",
+    "category": "Economics",
+    "publicationYear": 2014,
+    "branchId": "BR04",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK005",
+    "title": "The Data Handbook - Vol. 5",
+    "author": "Author 05",
+    "category": "Management",
+    "publicationYear": 2025,
+    "branchId": "BR05",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK006",
+    "title": "Applied Analytics - Vol. 6",
+    "author": "Author 06",
+    "category": "Data Science",
+    "publicationYear": 2014,
+    "branchId": "BR01",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK007",
+    "title": "The Modern Manager - Vol. 7",
+    "author": "Author 07",
+    "category": "Business",
+    "publicationYear": 2020,
+    "branchId": "BR02",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK008",
+    "title": "Business Strategy - Vol. 8",
+    "author": "Author 08",
+    "category": "Technology",
+    "publicationYear": 2012,
+    "branchId": "BR03",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK009",
+    "title": "Database Systems - Vol. 9",
+    "author": "Author 09",
+    "category": "Fiction",
+    "publicationYear": 2023,
+    "branchId": "BR04",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK010",
+    "title": "Financial Thinking - Vol. 10",
+    "author": "Author 10",
+    "category": "Economics",
+    "publicationYear": 2019,
+    "branchId": "BR05",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK011",
+    "title": "The Data Handbook - Vol. 11",
+    "author": "Author 11",
+    "category": "Management",
+    "publicationYear": 2024,
+    "branchId": "BR01",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK012",
+    "title": "Applied Analytics - Vol. 12",
+    "author": "Author 12",
+    "category": "Data Science",
+    "publicationYear": 2022,
+    "branchId": "BR02",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK013",
+    "title": "The Modern Manager - Vol. 13",
+    "author": "Author 13",
+    "category": "Business",
+    "publicationYear": 2024,
+    "branchId": "BR03",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK014",
+    "title": "Business Strategy - Vol. 14",
+    "author": "Author 14",
+    "category": "Technology",
+    "publicationYear": 2022,
+    "branchId": "BR04",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK015",
+    "title": "Database Systems - Vol. 15",
+    "author": "Author 15",
+    "category": "Fiction",
+    "publicationYear": 2013,
+    "branchId": "BR05",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK016",
+    "title": "Financial Thinking - Vol. 16",
+    "author": "Author 16",
+    "category": "Economics",
+    "publicationYear": 2013,
+    "branchId": "BR01",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK017",
+    "title": "The Data Handbook - Vol. 17",
+    "author": "Author 17",
+    "category": "Management",
+    "publicationYear": 2016,
+    "branchId": "BR02",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK018",
+    "title": "Applied Analytics - Vol. 18",
+    "author": "Author 18",
+    "category": "Data Science",
+    "publicationYear": 2016,
+    "branchId": "BR03",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK019",
+    "title": "The Modern Manager - Vol. 19",
+    "author": "Author 19",
+    "category": "Business",
+    "publicationYear": 2014,
+    "branchId": "BR04",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK020",
+    "title": "Business Strategy - Vol. 20",
+    "author": "Author 20",
+    "category": "Technology",
+    "publicationYear": 2013,
+    "branchId": "BR05",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK021",
+    "title": "Database Systems - Vol. 21",
+    "author": "Author 21",
+    "category": "Fiction",
+    "publicationYear": 2024,
+    "branchId": "BR01",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK022",
+    "title": "Financial Thinking - Vol. 22",
+    "author": "Author 22",
+    "category": "Economics",
+    "publicationYear": 2023,
+    "branchId": "BR02",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK023",
+    "title": "The Data Handbook - Vol. 23",
+    "author": "Author 23",
+    "category": "Management",
+    "publicationYear": 2022,
+    "branchId": "BR03",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK024",
+    "title": "Applied Analytics - Vol. 24",
+    "author": "Author 24",
+    "category": "Data Science",
+    "publicationYear": 2021,
+    "branchId": "BR04",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK025",
+    "title": "The Modern Manager - Vol. 25",
+    "author": "Author 25",
+    "category": "Business",
+    "publicationYear": 2024,
+    "branchId": "BR05",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK026",
+    "title": "Business Strategy - Vol. 26",
+    "author": "Author 01",
+    "category": "Technology",
+    "publicationYear": 2019,
+    "branchId": "BR01",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK027",
+    "title": "Database Systems - Vol. 27",
+    "author": "Author 02",
+    "category": "Fiction",
+    "publicationYear": 2013,
+    "branchId": "BR02",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK028",
+    "title": "Financial Thinking - Vol. 28",
+    "author": "Author 03",
+    "category": "Economics",
+    "publicationYear": 2022,
+    "branchId": "BR03",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK029",
+    "title": "The Data Handbook - Vol. 29",
+    "author": "Author 04",
+    "category": "Management",
+    "publicationYear": 2012,
+    "branchId": "BR04",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK030",
+    "title": "Applied Analytics - Vol. 30",
+    "author": "Author 05",
+    "category": "Data Science",
+    "publicationYear": 2021,
+    "branchId": "BR05",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK031",
+    "title": "The Modern Manager - Vol. 31",
+    "author": "Author 06",
+    "category": "Business",
+    "publicationYear": 2014,
+    "branchId": "BR01",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK032",
+    "title": "Business Strategy - Vol. 32",
+    "author": "Author 07",
+    "category": "Technology",
+    "publicationYear": 2024,
+    "branchId": "BR02",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK033",
+    "title": "Database Systems - Vol. 33",
+    "author": "Author 08",
+    "category": "Fiction",
+    "publicationYear": 2021,
+    "branchId": "BR03",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK034",
+    "title": "Financial Thinking - Vol. 34",
+    "author": "Author 09",
+    "category": "Economics",
+    "publicationYear": 2014,
+    "branchId": "BR04",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK035",
+    "title": "The Data Handbook - Vol. 35",
+    "author": "Author 10",
+    "category": "Management",
+    "publicationYear": 2023,
+    "branchId": "BR05",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK036",
+    "title": "Applied Analytics - Vol. 36",
+    "author": "Author 11",
+    "category": "Data Science",
+    "publicationYear": 2022,
+    "branchId": "BR01",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK037",
+    "title": "The Modern Manager - Vol. 37",
+    "author": "Author 12",
+    "category": "Business",
+    "publicationYear": 2022,
+    "branchId": "BR02",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK038",
+    "title": "Business Strategy - Vol. 38",
+    "author": "Author 13",
+    "category": "Technology",
+    "publicationYear": 2016,
+    "branchId": "BR03",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK039",
+    "title": "Database Systems - Vol. 39",
+    "author": "Author 14",
+    "category": "Fiction",
+    "publicationYear": 2020,
+    "branchId": "BR04",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK040",
+    "title": "Financial Thinking - Vol. 40",
+    "author": "Author 15",
+    "category": "Economics",
+    "publicationYear": 2012,
+    "branchId": "BR05",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK041",
+    "title": "The Data Handbook - Vol. 41",
+    "author": "Author 16",
+    "category": "Management",
+    "publicationYear": 2022,
+    "branchId": "BR01",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK042",
+    "title": "Applied Analytics - Vol. 42",
+    "author": "Author 17",
+    "category": "Data Science",
+    "publicationYear": 2020,
+    "branchId": "BR02",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK043",
+    "title": "The Modern Manager - Vol. 43",
+    "author": "Author 18",
+    "category": "Business",
+    "publicationYear": 2020,
+    "branchId": "BR03",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK044",
+    "title": "Business Strategy - Vol. 44",
+    "author": "Author 19",
+    "category": "Technology",
+    "publicationYear": 2012,
+    "branchId": "BR04",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK045",
+    "title": "Database Systems - Vol. 45",
+    "author": "Author 20",
+    "category": "Fiction",
+    "publicationYear": 2025,
+    "branchId": "BR05",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK046",
+    "title": "Financial Thinking - Vol. 46",
+    "author": "Author 21",
+    "category": "Economics",
+    "publicationYear": 2014,
+    "branchId": "BR01",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK047",
+    "title": "The Data Handbook - Vol. 47",
+    "author": "Author 22",
+    "category": "Management",
+    "publicationYear": 2022,
+    "branchId": "BR02",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK048",
+    "title": "Applied Analytics - Vol. 48",
+    "author": "Author 23",
+    "category": "Data Science",
+    "publicationYear": 2013,
+    "branchId": "BR03",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK049",
+    "title": "The Modern Manager - Vol. 49",
+    "author": "Author 24",
+    "category": "Business",
+    "publicationYear": 2015,
+    "branchId": "BR04",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK050",
+    "title": "Business Strategy - Vol. 50",
+    "author": "Author 25",
+    "category": "Technology",
+    "publicationYear": 2023,
+    "branchId": "BR05",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK051",
+    "title": "Database Systems - Vol. 51",
+    "author": "Author 01",
+    "category": "Fiction",
+    "publicationYear": 2025,
+    "branchId": "BR01",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK052",
+    "title": "Financial Thinking - Vol. 52",
+    "author": "Author 02",
+    "category": "Economics",
+    "publicationYear": 2015,
+    "branchId": "BR02",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK053",
+    "title": "The Data Handbook - Vol. 53",
+    "author": "Author 03",
+    "category": "Management",
+    "publicationYear": 2020,
+    "branchId": "BR03",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK054",
+    "title": "Applied Analytics - Vol. 54",
+    "author": "Author 04",
+    "category": "Data Science",
+    "publicationYear": 2018,
+    "branchId": "BR04",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK055",
+    "title": "The Modern Manager - Vol. 55",
+    "author": "Author 05",
+    "category": "Business",
+    "publicationYear": 2017,
+    "branchId": "BR05",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK056",
+    "title": "Business Strategy - Vol. 56",
+    "author": "Author 06",
+    "category": "Technology",
+    "publicationYear": 2023,
+    "branchId": "BR01",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK057",
+    "title": "Database Systems - Vol. 57",
+    "author": "Author 07",
+    "category": "Fiction",
+    "publicationYear": 2012,
+    "branchId": "BR02",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK058",
+    "title": "Financial Thinking - Vol. 58",
+    "author": "Author 08",
+    "category": "Economics",
+    "publicationYear": 2016,
+    "branchId": "BR03",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK059",
+    "title": "The Data Handbook - Vol. 59",
+    "author": "Author 09",
+    "category": "Management",
+    "publicationYear": 2020,
+    "branchId": "BR04",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK060",
+    "title": "Applied Analytics - Vol. 60",
+    "author": "Author 10",
+    "category": "Data Science",
+    "publicationYear": 2025,
+    "branchId": "BR05",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK061",
+    "title": "The Modern Manager - Vol. 61",
+    "author": "Author 11",
+    "category": "Business",
+    "publicationYear": 2025,
+    "branchId": "BR01",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK062",
+    "title": "Business Strategy - Vol. 62",
+    "author": "Author 12",
+    "category": "Technology",
+    "publicationYear": 2023,
+    "branchId": "BR02",
+    "totalCopies": 8
+  },
+  {
+    "bookId": "BK063",
+    "title": "Database Systems - Vol. 63",
+    "author": "Author 13",
+    "category": "Fiction",
+    "publicationYear": 2014,
+    "branchId": "BR03",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK064",
+    "title": "Financial Thinking - Vol. 64",
+    "author": "Author 14",
+    "category": "Economics",
+    "publicationYear": 2025,
+    "branchId": "BR04",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK065",
+    "title": "The Data Handbook - Vol. 65",
+    "author": "Author 15",
+    "category": "Management",
+    "publicationYear": 2012,
+    "branchId": "BR05",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK066",
+    "title": "Applied Analytics - Vol. 66",
+    "author": "Author 16",
+    "category": "Data Science",
+    "publicationYear": 2013,
+    "branchId": "BR01",
+    "totalCopies": 3
+  },
+  {
+    "bookId": "BK067",
+    "title": "The Modern Manager - Vol. 67",
+    "author": "Author 17",
+    "category": "Business",
+    "publicationYear": 2017,
+    "branchId": "BR02",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK068",
+    "title": "Business Strategy - Vol. 68",
+    "author": "Author 18",
+    "category": "Technology",
+    "publicationYear": 2020,
+    "branchId": "BR03",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK069",
+    "title": "Database Systems - Vol. 69",
+    "author": "Author 19",
+    "category": "Fiction",
+    "publicationYear": 2012,
+    "branchId": "BR04",
+    "totalCopies": 5
+  },
+  {
+    "bookId": "BK070",
+    "title": "Financial Thinking - Vol. 70",
+    "author": "Author 20",
+    "category": "Economics",
+    "publicationYear": 2021,
+    "branchId": "BR05",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK071",
+    "title": "The Data Handbook - Vol. 71",
+    "author": "Author 21",
+    "category": "Management",
+    "publicationYear": 2023,
+    "branchId": "BR01",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK072",
+    "title": "Applied Analytics - Vol. 72",
+    "author": "Author 22",
+    "category": "Data Science",
+    "publicationYear": 2016,
+    "branchId": "BR02",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK073",
+    "title": "The Modern Manager - Vol. 73",
+    "author": "Author 23",
+    "category": "Business",
+    "publicationYear": 2015,
+    "branchId": "BR03",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK074",
+    "title": "Business Strategy - Vol. 74",
+    "author": "Author 24",
+    "category": "Technology",
+    "publicationYear": 2016,
+    "branchId": "BR04",
+    "totalCopies": 4
+  },
+  {
+    "bookId": "BK075",
+    "title": "Database Systems - Vol. 75",
+    "author": "Author 25",
+    "category": "Fiction",
+    "publicationYear": 2023,
+    "branchId": "BR05",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK076",
+    "title": "Financial Thinking - Vol. 76",
+    "author": "Author 01",
+    "category": "Economics",
+    "publicationYear": 2021,
+    "branchId": "BR01",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK077",
+    "title": "The Data Handbook - Vol. 77",
+    "author": "Author 02",
+    "category": "Management",
+    "publicationYear": 2017,
+    "branchId": "BR02",
+    "totalCopies": 7
+  },
+  {
+    "bookId": "BK078",
+    "title": "Applied Analytics - Vol. 78",
+    "author": "Author 03",
+    "category": "Data Science",
+    "publicationYear": 2020,
+    "branchId": "BR03",
+    "totalCopies": 6
+  },
+  {
+    "bookId": "BK079",
+    "title": "The Modern Manager - Vol. 79",
+    "author": "Author 04",
+    "category": "Business",
+    "publicationYear": 2019,
+    "branchId": "BR04",
+    "totalCopies": 2
+  },
+  {
+    "bookId": "BK080",
+    "title": "Business Strategy - Vol. 80",
+    "author": "Author 05",
+    "category": "Technology",
+    "publicationYear": 2025,
+    "branchId": "BR05",
+    "totalCopies": 6
+  }
+]
