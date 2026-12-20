@@ -1,0 +1,2 @@
+const l=db.getCollection("Loans"), b=db.getCollection("Branches");
+printjson({loans:l.countDocuments({}),branches:b.countDocuments({}),statuses:l.aggregate([{$group:{_id:"$loan_status",count:{$sum:1}}}]).toArray(),duplicate_loan_ids:l.aggregate([{$group:{_id:"$loan_id",n:{$sum:1}}},{$match:{n:{$gt:1}}},{$count:"count"}]).toArray(),unmatched_branches:l.aggregate([{$lookup:{from:"Branches",localField:"branch_id",foreignField:"branch_id",as:"b"}},{$match:{b:{$size:0}}},{$count:"count"}]).toArray()});
